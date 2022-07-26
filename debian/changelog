@@ -1,3 +1,13 @@
+linux-firmware (1.187.33) focal; urgency=medium
+
+  * Upgrade yellow carp DMCUB firmware to fix suspend failure  (LP: #1981922)
+    - amdgpu: Update yellow carp firmware from 21.50
+    - amdgpu: update yellow carp firmware for 22.10
+    - amdgpu: update Yellow Carp VCN firmware
+    - amdgpu: update yellow carp DMCUB firmware
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 26 Jul 2022 10:40:15 +0200
+
 linux-firmware (1.187.32) focal; urgency=medium
 
   * Enable Asus USB-BT500 Bluetooth dongle(0b05:190e) (LP: #1976613)
