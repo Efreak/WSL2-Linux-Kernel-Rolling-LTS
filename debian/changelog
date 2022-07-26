@@ -1,3 +1,12 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.4) jammy; urgency=medium
+
+  * Upgrade yellow carp DMCUB firmware to fix suspend failure  (LP: #1981922)
+    - amdgpu: update yellow carp firmware for 22.10
+    - amdgpu: update Yellow Carp VCN firmware
+    - amdgpu: update yellow carp DMCUB firmware
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 26 Jul 2022 10:35:02 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.3) jammy; urgency=medium
 
   * [SRU][F][linux-firmware] UBUNTU: SAUCE: Update firmware of WCN6855 (LP: #1972806)
