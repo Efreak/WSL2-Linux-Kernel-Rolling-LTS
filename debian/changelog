@@ -1,3 +1,18 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.5) jammy; urgency=medium
+
+  * REQUEST add meson vdec firmware to arm64 linux-firmware package (LP: #1986743)
+    - [Packaging] Include meson/vdec firmware
+  * Update firmware for DCN316/GFX1037 (LP: #1983291)
+    - amdgpu: update gc_10_3_7_rlc firmware
+    - amdgpu: update psp_13_0_8 firmware
+    - amdgpu: update dcn_3_1_6_dmcub firmware
+    - amdgpu: update DMCUB firmware for DCN 3.1.6
+  * Linux Firmware drops AMD RX6650 XT Performance (LP: #1984004)
+    - amdgpu: update dimgrey cavefish firmware for 22.10
+    - amdgpu: update dimgrey cavefish to release 22.20
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 31 Aug 2022 13:11:53 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.4) jammy; urgency=medium
 
   * Upgrade yellow carp DMCUB firmware to fix suspend failure  (LP: #1981922)
