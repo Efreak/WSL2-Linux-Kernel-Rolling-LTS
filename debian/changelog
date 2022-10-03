@@ -1,3 +1,10 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.6) jammy; urgency=medium
+
+  * i915: Add GuC v70.1.1 for all platforms (LP: #1990945)
+    - i915: Add GuC v70.1.1 for all platforms
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 03 Oct 2022 13:08:31 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.5) jammy; urgency=medium
 
   * REQUEST add meson vdec firmware to arm64 linux-firmware package (LP: #1986743)
