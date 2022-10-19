@@ -1,3 +1,9 @@
+linux-firmware (20220923.gitf09bebf3-0ubuntu1.0) kinetic; urgency=medium
+
+  * Initial dummy SRU release.
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 19 Oct 2022 11:16:44 +0200
+
 linux-firmware (20220923.gitf09bebf3-0ubuntu1) kinetic; urgency=medium
 
   * Miscellaneous Ubuntu changes
