@@ -1,3 +1,12 @@
+linux-firmware (1.187.34) focal; urgency=medium
+
+  * AX210 (8086:e024) WLAN init failed ucode -5 after upgrading to 5.15 intel IoTG kernel (LP: #1992118)
+    - iwlwifi: add new FWs from core64-96 release
+    - iwlwifi: add new FWs from core66-88 release
+    - iwlwifi: add new FWs from core68-60 release
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 19 Oct 2022 10:23:15 +0200
+
 linux-firmware (1.187.33) focal; urgency=medium
 
   * Upgrade yellow carp DMCUB firmware to fix suspend failure  (LP: #1981922)
