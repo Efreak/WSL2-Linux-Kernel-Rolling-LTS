@@ -1,3 +1,36 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.7) jammy; urgency=medium
+
+  * Add support for Intel DG2 (LP: #1971712)
+    - i915: Add DMC v2.07 for DG2
+    - i915: Add GuC v70.4.1 for DG2
+    - i915: Add GuC v70.5.1 for DG1, DG2, TGL and ADL-P
+  * MIssing GPU firmware for AMD Ryzen 7000 desktop on Jammy 22.04 (LP: #1993223)
+    - amdgpu: add firmware for DCN 3.1.5 IP block
+    - amdgpu: add firmware for GC 10.3.6 IP block
+    - amdgpu: add firmware for PSP 13.0.5 IP block
+    - amdgpu: add firmware for SDMA 5.2.6 IP block
+    - amdgpu: add firmware for VCN 3.1.2 IP block
+  * Support Intel IPU6 MIPI camera (LP: #1987595)
+    - SAUCE: intel-ipu6: update ipu6ep firmware
+    - SAUCE: intel-ivsc: support more sensors
+    - SAUCE: intel-ivsc: add more firmware
+  * Realtek 8852c WiFi/BT firmware support (LP: #1995046)
+    - rtw89: 8852c: add new firmware v0.27.20.0 for RTL8852C
+    - rtw89: 8852c: update fw to v0.27.36.0
+    - rtw89: 8852c: update fw to v0.27.42.0
+    - rtw89: 8852c: update fw to v0.27.56.0
+    - rtw89: 8852c: update fw to v0.27.56.1
+    - rtl_bt: Add firmware and config files for RTL8852C
+    - rtl_bt: Update RTL8852C BT USB firmware to 0xDFB8_5A33
+    - rtl_bt: Update RTL8852C BT USB firmware to 0xD5B8_A40A
+  * Add cs35l41 firmware loading support (LP: #1995957)
+    - linux-firmware: Add firmware for Cirrus CS35L41
+    - linux-firmware: Add firmware for Cirrus CS35L41 on HP Laptops
+    - linux-firmware: Add firmware for Cirrus CS35L41 on Lenovo Laptops
+    - linux-firmware: Add firmware for Cirrus CS35L41 on ASUS Laptops
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 16 Nov 2022 15:59:19 +0100
+
 linux-firmware (20220329.git681281e4-0ubuntu3.6) jammy; urgency=medium
 
   * i915: Add GuC v70.1.1 for all platforms (LP: #1990945)
