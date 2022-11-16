@@ -1,3 +1,10 @@
+linux-firmware (1.187.35) focal; urgency=medium
+
+  * linux-firmware: add sdio firmware for qca9377 wifi module (LP: #1993609)
+    - ath10k: add SDIO firmware for QCA9377 WiFi
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 16 Nov 2022 14:39:03 +0100
+
 linux-firmware (1.187.34) focal; urgency=medium
 
   * AX210 (8086:e024) WLAN init failed ucode -5 after upgrading to 5.15 intel IoTG kernel (LP: #1992118)
