@@ -1,3 +1,24 @@
+linux-firmware (20220923.gitf09bebf3-0ubuntu1.1) kinetic; urgency=medium
+
+  * Add support for Intel DG2 (LP: #1971712)
+    - i915: Add GuC v70.5.1 for DG1, DG2, TGL and ADL-P
+  * Miscellaneous Ubuntu changes
+    - Initial dummy SRU release
+  * Support Intel IPU6 MIPI camera (LP: #1987595)
+    - SAUCE: intel-ipu6: update ipu6ep firmware
+    - SAUCE: intel-ivsc: support more sensors
+    - SAUCE: intel-ivsc: add more firmware
+  * Realtek 8852c WiFi/BT firmware support (LP: #1995046)
+    - rtw89: 8852c: update fw to v0.27.56.0
+    - rtw89: 8852c: update fw to v0.27.56.1
+    - rtl_bt: Update RTL8852C BT USB firmware to 0xD5B8_A40A
+  * Add cs35l41 firmware loading support (LP: #1995957)
+    - linux-firmware: Add firmware for Cirrus CS35L41 on HP Laptops
+    - linux-firmware: Add firmware for Cirrus CS35L41 on Lenovo Laptops
+    - linux-firmware: Add firmware for Cirrus CS35L41 on ASUS Laptops
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 16 Nov 2022 16:12:23 +0100
+
 linux-firmware (20220923.gitf09bebf3-0ubuntu1.0) kinetic; urgency=medium
 
   * Initial dummy SRU release.
