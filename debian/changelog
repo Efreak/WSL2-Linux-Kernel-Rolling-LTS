@@ -1,3 +1,13 @@
+linux-firmware (20220923.gitf09bebf3-0ubuntu1.2) kinetic; urgency=medium
+
+  * Mediatek WLAN RZ616(MT7922) SAR table control (LP: #1997200)
+    - linux-firmware: update firmware for MT7922 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7922)
+  * New DMCUB FW for AMD amdgpu DCN 3.1.6 (LP: #1998468)
+    - amdgpu: update DMCUB firmware for DCN 3.1.6
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 12 Dec 2022 09:00:03 +0100
+
 linux-firmware (20220923.gitf09bebf3-0ubuntu1.1) kinetic; urgency=medium
 
   * Add support for Intel DG2 (LP: #1971712)
