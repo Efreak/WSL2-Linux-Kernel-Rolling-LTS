@@ -1,3 +1,10 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.9) jammy; urgency=medium
+
+  * Fix The Bluetooth connection cannot be established between two Ubuntu 22.04 systems with Realtek 8821 (LP: #1999491)
+    - linux-firmware: rtl_bt: Update RTL8821C BT(USB I/F) FW to 0x75b8_f098
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 13 Dec 2022 10:34:26 +0100
+
 linux-firmware (20220329.git681281e4-0ubuntu3.8) jammy; urgency=medium
 
   * Mediatek WLAN RZ616(MT7922) SAR table control (LP: #1997200)
