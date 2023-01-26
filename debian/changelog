@@ -1,3 +1,51 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.10) jammy; urgency=medium
+
+  * Update dg2_dmc to 2.08 (LP: #1999375)
+    - i915: Add DMC v2.08 for DG2
+  * Update firmware for hwe/oem kernel migrations (LP: #1999406)
+    - [Packaging] scripts: add back list-lts-update-files
+    - Mellanox: Add lc_ini_bundle for xx.2010.1006
+    - qcom: add firmware files for Adreno a330
+    - qcom: add firmware files for Adreno a420 & related generations
+    - ath11k: QCN9074 hw1.0: add board-2.bin
+    - ath11k: QCN9074 hw1.0: add to WLAN.HK.2.5.0.1-01208-QCAHKSWPL_SILICONZ-1
+    - ath11k: WCN6750 hw1.0: add board-2.bin
+    - ath11k: WCN6750 hw1.0: add to WLAN.MSL.1.0.1-00887-QCAMSLSWPLZ-1
+    - ath10k: QCA99X0 hw2.0: add board-2.bin
+    - ath10k: WCN3990 hw1.0: add board-2.bin
+    - Add initial AzureWave AW-CM256SM NVRAM file
+    - [Packaging] rules: Don't build firmware during package build
+    - Add pre-compiled echoaudio firmware
+    - SAUCE: Revert "UBUNTU: SAUCE: check_whence.py: Ignore ea/ directory"
+    - i915: Add versionless HuC files for current platforms
+    - iwlwifi: add new FWs from core69-81 release
+  * amdgpu: missing firmware for navi31 (LP: #2000133)
+    - amdgpu: add DCN 3.2.0 firmware for amd-5.4
+    - amdgpu: add GC 11.0.0 firmware for amd-5.4
+    - amdgpu: add PSP 13.0.0 firmware for amd-5.4
+    - amdgpu: Add SDMA 6.0.0 firmware for amd-5.4
+    - amdgpu: add SMU 13.0.0 firmware for amd-5.4
+    - amdgpu: add VCN 4.0.0 firmware for amd-5.4
+    - amdgpu: update GC11.0.0 firmware from amd-5.4
+    - amdgpu: update PSP13.0.0 firmware from amd-5.4
+    - amdgpu: update SDMA6.0.0 firmware from amd-5.4
+    - amdgpu: update SMU13.0.0 firmware from amd-5.4
+    - amdgpu: update VCN4.0.0 firmware from amd-5.4
+  * Wireless: Enable RTL8852BE wifi driver (LP: #2002601)
+    - rtw89: 8852b: update fw to v0.27.32.1
+    - Revert "rtw89: 8852b: update fw to v0.27.32.1"
+    - rtw89: 8852b: add initial fw v0.27.32.0
+    - rtw89: 8852b: update fw to v0.27.32.1
+  * amdgpu: missing firmware for navi33 (LP: #2003846)
+    - amdgpu: add DCN3.2.1 firmware from amd-5.4
+    - amdgpu: add GC11.0.2 firmware from amd-5.4
+    - amdgpu: add PSP13.0.7 firmware from amd-5.4
+    - amdgpu: add SDMA6.0.2 firmware from amd-5.4
+    - amdgpu: add SMU13.0.7 firmware from amd-5.4
+    - amdgpu: add VCN4.0.4 firmware from amd-5.4
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 26 Jan 2023 09:10:12 +0100
+
 linux-firmware (20220329.git681281e4-0ubuntu3.9) jammy; urgency=medium
 
   * Fix The Bluetooth connection cannot be established between two Ubuntu 22.04 systems with Realtek 8821 (LP: #1999491)
