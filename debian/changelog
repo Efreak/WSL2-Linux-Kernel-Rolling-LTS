@@ -1,3 +1,27 @@
+linux-firmware (1.187.36) focal; urgency=medium
+
+  * Update firmware for hwe/oem kernel migrations (LP: #1999406)
+    - [Packaging] scripts/list-lts-update-files: Handle symlinks and special fws
+    - cypress: add Cypress firmware and clm_blob files
+    - ath11k: IPQ6018 hw1.0: add board-2.bin
+    - ath11k: IPQ6018 hw1.0: add to WLAN.HK.2.1.0.1-01238-QCAHKSWPL_SILICONZ-2
+    - ath11k: IPQ8074 hw2.0: add board-2.bin
+    - ath11k: IPQ8074 hw2.0: add to WLAN.HK.2.1.0.1-01238-QCAHKSWPL_SILICONZ-2
+    - brcm: Add NVRAM for Vamrs 96boards Rock960
+    - brcm: Add nvram for the Predia Basic tablet
+    - brcm: Add nvram for the Chuwi Hi8 (CWI509) tablet
+    - cypress: update firmware for cyw43012 sdio
+    - cypress: update firmware for cyw43430 sdio
+    - cypress: update firmware for cyw43455 sdio
+    - cypress: update firmware for cyw4354 sdio
+    - cypress: update firmware for cyw4356 sdio
+    - cypress: update firmware for cyw43570 pcie
+    - cypress: update firmware for cyw4373 sdio
+    - brcm: add missing symlink for Pi Zero W NVRAM file
+    - brcm: Add 43455 based AP6255 NVRAM for the ACEPC T8 Mini PC
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 26 Jan 2023 09:03:57 +0100
+
 linux-firmware (1.187.35) focal; urgency=medium
 
   * linux-firmware: add sdio firmware for qca9377 wifi module (LP: #1993609)
