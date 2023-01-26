@@ -1,3 +1,10 @@
+linux-firmware (20220923.gitf09bebf3-0ubuntu1.4) kinetic; urgency=medium
+
+  * Update dg2_dmc to 2.08 (LP: #1999375)
+    - i915: Add DMC v2.08 for DG2
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 26 Jan 2023 09:14:37 +0100
+
 linux-firmware (20220923.gitf09bebf3-0ubuntu1.3) kinetic; urgency=medium
 
   * Fix The Bluetooth connection cannot be established between two Ubuntu 22.04 systems with Realtek 8821 (LP: #1999491)
