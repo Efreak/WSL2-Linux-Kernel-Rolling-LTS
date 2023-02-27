@@ -440,18 +440,3 @@ Link: vsc/soc_a1_prod/ivsc_skucfg_ovti9738_0_1_a1_prod.bin -> ivsc_skucfg_ovti97
 
 Licence: Redistributable. See LICENSE.ivsc_firmware for details.
 Also available from https://github.com/intel/ivsc-firmware/blob/main/LICENSE
-
---------------------------------------------------------------------------
-
-Driver: ath11k - Qualcomm Technologies 802.11ax chipset support
-
-File: ath11k/WCN6855/hw2.0/board-2.bin
-File: ath11k/WCN6855/hw2.0/1.1/WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.9/amss.bin
-File: ath11k/WCN6855/hw2.0/1.1/WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.9/m3.bin
-Link: ath11k/WCN6855/hw2.0/amss.bin -> 1.1/WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.9/amss.bin
-Link: ath11k/WCN6855/hw2.0/m3.bin -> 1.1/WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.9/m3.bin
-Link: ath11k/WCN6855/hw2.1 -> hw2.0
-Version: WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.9
-License: ath11k/WCN6855/hw2.0/1.1/WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.9/Notice.txt
-
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k for details
