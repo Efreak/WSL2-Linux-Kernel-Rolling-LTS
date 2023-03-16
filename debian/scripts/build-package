@@ -1,0 +1,31 @@
+#!/bin/bash -eu
+#
+# Wrapper around dpkg-buildpackage
+#
+
+function out()
+{
+    local rc=${?}
+
+    trap - EXIT INT TERM HUP
+    if [ ${rc} -ne 0 ] ; then
+        echo "Error: Script failed" >&2
+    fi
+
+    exit "${rc}"
+}
+
+if [ -n "$(git status --porcelain)" ] ; then
+    echo "Repo is unclean" >&2
+    exit 1
+fi
+
+trap out EXIT INT TERM HUP
+
+# Default dpkg-builpackage options
+opts=(
+    "-i"  # Exclude revision control files and directories (diff)
+    "-I"  # Exclude revision control files and directories (tarball)
+)
+
+dpkg-buildpackage "${opts[@]}" "${@}"
