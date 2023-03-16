@@ -1,3 +1,15 @@
+linux-firmware (20220923.gitf09bebf3-0ubuntu1.5) kinetic; urgency=medium
+
+  * Frequent wakeups on HP Pro x360 435 13.3 inch G9 using Qualcomm FastConnect 6900 (LP: #2006458)
+    - ath11k: WCN6855 hw2.0: update board-2.bin
+    - ath11k: WCN6855 hw2.0: update to WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.23
+  * Wi-Fi 6E does not work in Canada with Intel AX210 (LP: #1997908)
+    - iwlwifi: add new FWs from core69-81 release
+    - iwlwifi: add new FWs from core72-129 release
+    - iwlwifi: add new PNVM binaries from core74-44 release
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 16 Mar 2023 15:57:31 +0100
+
 linux-firmware (20220923.gitf09bebf3-0ubuntu1.4) kinetic; urgency=medium
 
   * Update dg2_dmc to 2.08 (LP: #1999375)
