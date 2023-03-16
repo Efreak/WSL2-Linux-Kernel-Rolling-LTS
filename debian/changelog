@@ -1,3 +1,14 @@
+linux-firmware (1.187.37) focal; urgency=medium
+
+  * Frequent wakeups on HP Pro x360 435 13.3 inch G9 using Qualcomm FastConnect 6900 (LP: #2006458)
+    - SAUCE: ath11k: WCN6855 hw2.0: Move fw to correct location
+    - ath11k: add links for WCN6855 hw2.1
+    - WHENCE: ath11k: move regdb.bin before board-2.bin
+    - ath11k: WCN6855 hw2.0: update board-2.bin
+    - ath11k: WCN6855 hw2.0: update to WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.23
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 16 Mar 2023 11:57:37 +0100
+
 linux-firmware (1.187.36) focal; urgency=medium
 
   * Update firmware for hwe/oem kernel migrations (LP: #1999406)
