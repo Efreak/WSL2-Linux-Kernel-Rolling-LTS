@@ -1,3 +1,23 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.11) jammy; urgency=medium
+
+  * Add firmware for amdgpu products with GC 11.01 (LP: #2008113)
+    - amdgpu: Add DCN 3.1.4 firmware
+    - amdgpu: Add GC 11.0.1 firmware
+    - amdgpu: Add SDMA 6.0.1 fimware
+    - amdgpu: Add PSP 13.0.4 firmware
+    - amdgpu: Add VCN 4.0.2 firmware
+    - amdgpu: Update GC 11.0.1 firmware
+  * Frequent wakeups on HP Pro x360 435 13.3 inch G9 using Qualcomm FastConnect 6900 (LP: #2006458)
+    - WHENCE: ath11k: move regdb.bin before board-2.bin
+    - ath11k: WCN6855 hw2.0: update board-2.bin
+    - ath11k: WCN6855 hw2.0: update to WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.23
+  * Ubuntu 22.04 XPS 13 plus 9320  kernel 6.0 OEM and 5.19 breaks wifi frequently (LP: #2007875)
+    - iwlwifi: add new FWs from core70-87 release
+  * mt7921: add support of MTFG table (LP: #2009642)
+    - linux-firmware: update firmware for MT7922 WiFi device
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 16 Mar 2023 11:47:07 +0100
+
 linux-firmware (20220329.git681281e4-0ubuntu3.10) jammy; urgency=medium
 
   * Update dg2_dmc to 2.08 (LP: #1999375)
