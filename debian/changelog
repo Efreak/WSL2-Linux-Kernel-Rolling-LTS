@@ -1,3 +1,10 @@
+linux-firmware (1.187.38) focal; urgency=medium
+
+  * linux-firmware fails to upgrade to linux-firmware 1.187.37 (LP: #2012372)
+    - [Packaging] Remove directory symlink before package upgrade
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 22 Mar 2023 10:16:20 +0100
+
 linux-firmware (1.187.37) focal; urgency=medium
 
   * Frequent wakeups on HP Pro x360 435 13.3 inch G9 using Qualcomm FastConnect 6900 (LP: #2006458)
