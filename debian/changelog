@@ -1,3 +1,9 @@
+linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.0) lunar; urgency=medium
+
+  * Initial dummy SRU release.
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 17 Apr 2023 08:21:23 +0200
+
 linux-firmware (20230323.gitbcdcfbcf-0ubuntu1) lunar; urgency=medium
 
   * Miscellaneous Ubuntu changes
