@@ -1,3 +1,17 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.13) jammy; urgency=medium
+
+  * Add Intel QAT Gen4 firmware (LP: #2012468)
+    - linux-firmware: add fw for qat_4xxx
+  * Update GPU F/W for DCN 3.1.4 products to fix S0i3 issue (LP: #2015297)
+    - amdgpu: Add GC 11.0.4 firmware
+    - amdgpu: Update DCN 3.1.4 firmware
+    - amdgpu: Update GC 11.0.1 firmware
+    - amdgpu: Update PSP 13.0.4 firmware
+    - amdgpu: Add PSP 13.0.11 firmware
+    - amdgpu: Update SDMA 6.0.1 firmware
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 21 Apr 2023 07:36:03 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.12) jammy; urgency=medium
 
   * Unsolicited wake from suspend with bluetooth connected (Intel AX211/AX201) (LP: #2008217)
