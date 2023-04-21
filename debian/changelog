@@ -1,3 +1,10 @@
+linux-firmware (1.187.39) focal; urgency=medium
+
+  * Add Intel QAT Gen4 firmware (LP: #2012468)
+    - linux-firmware: add fw for qat_4xxx
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 21 Apr 2023 07:26:52 +0200
+
 linux-firmware (1.187.38) focal; urgency=medium
 
   * linux-firmware fails to upgrade to linux-firmware 1.187.37 (LP: #2012372)
