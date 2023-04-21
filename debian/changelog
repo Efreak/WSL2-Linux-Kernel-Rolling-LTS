@@ -1,3 +1,10 @@
+linux-firmware (20220923.gitf09bebf3-0ubuntu1.6) kinetic; urgency=medium
+
+  * Add Intel QAT Gen4 firmware (LP: #2012468)
+    - linux-firmware: add fw for qat_4xxx
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 21 Apr 2023 07:41:25 +0200
+
 linux-firmware (20220923.gitf09bebf3-0ubuntu1.5) kinetic; urgency=medium
 
   * Frequent wakeups on HP Pro x360 435 13.3 inch G9 using Qualcomm FastConnect 6900 (LP: #2006458)
