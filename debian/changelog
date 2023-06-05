@@ -1,3 +1,11 @@
+linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.2) lunar; urgency=medium
+
+  * rtl8761b usb bluetooth doesn't work following reboot until unplug/replug (LP: #1968604)
+    - rtl_bt: Update RTL8761B BT UART firmware to 0x9DC6_D922
+    - rtl_bt: Update RTL8761B BT USB firmware to 0xDFC6_D922
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 05 Jun 2023 09:22:50 +0200
+
 linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.1) lunar; urgency=medium
 
   * Miscellaneous Ubuntu changes
