@@ -1,3 +1,11 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.14) jammy; urgency=medium
+
+  * rtl8761b usb bluetooth doesn't work following reboot until unplug/replug (LP: #1968604)
+    - rtl_bt: Update RTL8761B BT UART firmware to 0x9DC6_D922
+    - rtl_bt: Update RTL8761B BT USB firmware to 0xDFC6_D922
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 05 Jun 2023 09:32:37 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.13) jammy; urgency=medium
 
   * Add Intel QAT Gen4 firmware (LP: #2012468)
