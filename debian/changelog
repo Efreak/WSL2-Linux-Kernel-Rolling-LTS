@@ -1,3 +1,26 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.15) jammy; urgency=medium
+
+  * upgrade iwlwifi firmware of FW API 72 for WiFi 6E support in Malaysia and Morocco (LP: #2020627)
+    - iwlwifi: add new FWs from core72-129 release
+    - iwlwifi: add new PNVM binaries from core74-44 release
+    - iwlwifi: add new FWs from core74_pv-60 release
+    - iwlwifi: add new FWs from core75-47 release
+    - iwlwifi: add new FWs from core76-35 release
+    - iwlwifi: update core69 and core72 firmwares for Ty device
+    - iwlwifi: update core69 and core72 firmwares for So device
+  * i915: Add DMC/GuC/HuC firmware for Meteor Lake (LP: #2026253)
+    - i915: Add DMC v2.11 for MTL
+    - i915: Update MTL DMC to v2.12
+    - i915: Add GuC v70.6.6 for MTL
+    - i915: Add HuC v8.5.0 for MTL
+  * AMD Rembrandt / Phoenix PSR-SU related freezes (LP: #2024774)
+    - SAUCE: DMCUB updates for DCN314 and Yellow Carp
+  * potential S3 issue for amdgpu Navi 31/Navi33 (LP: #2024427)
+    - amdgpu: update GC 11.0.0 firmware for amd.5.5 release
+    - amdgpu: update GC 11.0.2 firmware for amd.5.5 release
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 07 Jul 2023 09:24:21 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.14) jammy; urgency=medium
 
   * rtl8761b usb bluetooth doesn't work following reboot until unplug/replug (LP: #1968604)
