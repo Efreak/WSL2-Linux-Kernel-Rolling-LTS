@@ -1,3 +1,13 @@
+linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.3) lunar; urgency=medium
+
+  * AMD Rembrandt / Phoenix PSR-SU related freezes (LP: #2024774)
+    - SAUCE: DMCUB updates for DCN314 and Yellow Carp
+  * potential S3 issue for amdgpu Navi 31/Navi33 (LP: #2024427)
+    - amdgpu: update GC 11.0.0 firmware for amd.5.5 release
+    - amdgpu: update GC 11.0.2 firmware for amd.5.5 release
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 07 Jul 2023 09:17:20 +0200
+
 linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.2) lunar; urgency=medium
 
   * rtl8761b usb bluetooth doesn't work following reboot until unplug/replug (LP: #1968604)
