@@ -1,3 +1,14 @@
+linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.4) lunar; urgency=medium
+
+  * Follow-up: potential S3 issue for amdgpu Navi 31/Navi33 (LP: #2027959)
+    - amdgpu: update GC 11.0.1 firmware for amd.5.5 release
+    - amdgpu: update GC 11.0.4 firmware for amd.5.5 release
+    - amdgpu: Update GC 11.0.1 and 11.0.4
+  * Add firmware files for HP G10 series laptops (LP: #2023193)
+    - cirrus: Add firmware and tuning files for HP G10 series laptops
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 19 Jul 2023 10:46:52 +0200
+
 linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.3) lunar; urgency=medium
 
   * AMD Rembrandt / Phoenix PSR-SU related freezes (LP: #2024774)
