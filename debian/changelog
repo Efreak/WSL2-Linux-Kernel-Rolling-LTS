@@ -1,3 +1,14 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.17) jammy; urgency=medium
+
+  * 20230323.gitbcdcfbcf-0ubuntu1.4 borks amdgpu (LP: #2029396)
+    - Revert "amdgpu: Update GC 11.0.1 and 11.0.4"
+    - Revert "amdgpu: update GC 11.0.4 firmware for amd.5.5 release"
+    - Revert "amdgpu: update GC 11.0.1 firmware for amd.5.5 release"
+    - Revert "amdgpu: update GC 11.0.2 firmware for amd.5.5 release"
+    - Revert "amdgpu: update GC 11.0.0 firmware for amd.5.5 release"
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 04 Aug 2023 15:01:18 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.16) jammy; urgency=medium
 
   * Follow-up: potential S3 issue for amdgpu Navi 31/Navi33 (LP: #2027959)
