@@ -1,3 +1,17 @@
+linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.6) lunar; urgency=medium
+
+  * Miscellaneous Ubuntu changes
+    - [Packaging] Check for /usr/bin/python3 in clean rule
+    - [Packaging] Add support for arbitrary git-build-recipe scripts
+  * External thunderbolt3 & built-in monitor black out on AMD Ryzen 9 PRO 7940HS w/ Radeon 780M Graphics (LP: #2029384)
+    - amdgpu: Update DMCUB for DCN314 & Yellow Carp
+  * Update PHX GPU F/W (LP: #2027959)
+    - amdgpu: update GC 11.0.1 firmware for amd.5.5 release
+    - amdgpu: update GC 11.0.4 firmware for amd.5.5 release
+    - amdgpu: Update GC 11.0.1 and 11.0.4
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 15 Aug 2023 11:55:34 +0200
+
 linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.5) lunar; urgency=medium
 
   * 20230323.gitbcdcfbcf-0ubuntu1.4 borks amdgpu (LP: #2029396)
