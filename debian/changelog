@@ -1,3 +1,19 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.18) jammy; urgency=medium
+
+  * External thunderbolt3 & built-in monitor black out on AMD Ryzen 9 PRO 7940HS w/ Radeon 780M Graphics (LP: #2029384)
+    - amdgpu: Update DMCUB for DCN314 & Yellow Carp
+  * Update PHX GPU F/W (LP: #2027959)
+    - amdgpu: update GC 11.0.1 firmware for amd.5.5 release
+    - amdgpu: update GC 11.0.4 firmware for amd.5.5 release
+    - amdgpu: Update GC 11.0.1 and 11.0.4
+  * Include the RTL8851BE support (LP: #2029377)
+    - rtl_bt: Add firmware and config files for RTL8851B
+    - rtw89: 8851b: add firmware v0.29.41.0
+  * Missing DG2 HUC firmware (i915) (LP: #2029345)
+    - i915: Add HuC 7.10.3 for DG2
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 15 Aug 2023 11:06:25 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.17) jammy; urgency=medium
 
   * 20230323.gitbcdcfbcf-0ubuntu1.4 borks amdgpu (LP: #2029396)
