@@ -1,3 +1,21 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.19) jammy; urgency=medium
+
+  * Missing firmware for Intel VPU on Intel Meteor Lake platforms (LP: #2031882)
+    - SAUCE: Add firmware for Intel VPU on Meteor Lake platforms
+  * Support Realtek RTL8852CE WiFi 6E/BT Combo (LP: #2025672)
+    - rtl_bt: Add firmware v2 file for RTL8852C
+    - rtw89: 8852c: update fw to v0.27.56.8
+    - rtw89: 8852c: update fw to v0.27.56.9
+    - rtw89: 8852c: update fw to v0.27.56.10
+    - rtw89: 8852c: update fw to v0.27.56.13
+  * S3 stress issue for amdgpu Navi 31/Navi33 (LP: #2024427)
+    - amdgpu: update GC 11.0.0 firmware for amd.5.5 release
+    - amdgpu: update GC 11.0.2 firmware for amd.5.5 release
+  * Support mipi camera on Intel Meteor Lake platform (LP: #2031412)
+    - SAUCE: Update Intel IPU6 firmware
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 22 Sep 2023 15:10:51 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.18) jammy; urgency=medium
 
   * External thunderbolt3 & built-in monitor black out on AMD Ryzen 9 PRO 7940HS w/ Radeon 780M Graphics (LP: #2029384)
