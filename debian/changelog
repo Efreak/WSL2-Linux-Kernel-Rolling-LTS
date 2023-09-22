@@ -1,3 +1,13 @@
+linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.7) lunar; urgency=medium
+
+  * linux-firmware is outdated (LP: #2033441)
+    - nvidia: update Tu10x and Tu11x signed firmware to support newer Turing HW
+  * S3 stress issue for amdgpu Navi 31/Navi33 (LP: #2024427)
+    - amdgpu: update GC 11.0.0 firmware for amd.5.5 release
+    - amdgpu: update GC 11.0.2 firmware for amd.5.5 release
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 22 Sep 2023 15:04:35 +0200
+
 linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.6) lunar; urgency=medium
 
   * Miscellaneous Ubuntu changes
