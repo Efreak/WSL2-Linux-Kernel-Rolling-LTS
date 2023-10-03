@@ -1,3 +1,10 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.20) jammy; urgency=medium
+
+  * Multiple RTL8851BE BT stability issues (LP: #2037224)
+    - rtl_bt: Update RTL8851B BT USB firmware to 0x048A_D230
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 03 Oct 2023 10:49:35 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.19) jammy; urgency=medium
 
   * Missing firmware for Intel VPU on Intel Meteor Lake platforms (LP: #2031882)
