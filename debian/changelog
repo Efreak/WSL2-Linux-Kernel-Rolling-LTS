@@ -1,3 +1,13 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.21) jammy; urgency=medium
+
+  * linux-firmware is outdated (LP: #2033441)
+    - nvidia: update Tu10x and Tu11x signed firmware to support newer Turing HW
+  * NV31 XTX cannot boot into Ubuntu 22.04.3 Desktop with upstream(inbox) driver installed (LP: #2038745)
+    - amdgpu: update SMU 13.0.0 firmware for amd.5.5 release
+    - amdgpu: update SMU 13.0.7 firmware for amd.5.5 release
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 10 Oct 2023 11:34:40 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.20) jammy; urgency=medium
 
   * Multiple RTL8851BE BT stability issues (LP: #2037224)
