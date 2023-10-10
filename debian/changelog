@@ -1,3 +1,13 @@
+linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.8) lunar; urgency=medium
+
+  * NV31 XTX cannot boot into Ubuntu 22.04.3 Desktop with upstream(inbox) driver installed (LP: #2038745)
+    - amdgpu: update SMU 13.0.0 firmware for amd.5.5 release
+    - amdgpu: update SMU 13.0.7 firmware for amd.5.5 release
+  * Miscellaneous Ubuntu changes
+    - [Packaging] build-package: Add --clean commandline option
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 10 Oct 2023 11:44:25 +0200
+
 linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.7) lunar; urgency=medium
 
   * linux-firmware is outdated (LP: #2033441)
