@@ -1,3 +1,29 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.22) jammy; urgency=medium
+
+  * Update firmware for hwe-6.2/oem-6.5 kernel migrations (LP: #2029899)
+    - nvidia: add GA102/GA103/GA104/GA106/GA107 signed firmware
+    - rtlwifi: Add firmware v4.0 for RTL8188FU
+    - brcm: add configuration files for CyberTan WC121
+    - i915: Add DMC v2.18 for ADLP
+    - ath11k: IPQ5018 hw1.0: add board-2.bin
+    - ath11k: IPQ5018 hw1.0: add to WLAN.HK.2.6.0.1-00861-QCAHKSWPL_SILICONZ-1
+    - rtl_bt: Add firmware and config files for RTL8821CS
+    - brcm: Add nvram for the Advantech MICA-071 tablet
+    - rtlwifi: Add firmware v16.0 for RTL8710BU aka RTL8188GU
+    - rtw89: 8852b: add format-1 fw v0.29.26.0
+    - rtw89: 8852b: update format-1 fw to v0.29.29.0
+    - i915: Update ADLP DMC to v2.19
+    - rtw89: 8852b: update format-1 fw to v0.29.29.1
+    - rtlwifi: Add firmware v6.0 for RTL8192FU
+    - amdgpu: add initial GC 11.0.3 firmware
+    - amdgpu: add initial PSP 13.0.10 firmware
+    - amdgpu: add initial SDMA 6.0.3 firmware
+    - amdgpu: add initial SMU 13.0.10 firmware
+    - i915: Update ADLP DMC to v2.20
+    - rtw89: 8852b: update fw to v0.29.29.3
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 17 Oct 2023 09:25:15 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.21) jammy; urgency=medium
 
   * linux-firmware is outdated (LP: #2033441)
