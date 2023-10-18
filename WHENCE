@@ -4336,6 +4336,11 @@ Version: BT_SolarF_HrP2_REL56683
 File:intel/ibt-1040-4150.ddc
 Version: BT_SolarF_HrP2_REL56683
 
+File:intel/ibt-0291-0291.sfi
+Version: BT_GalePeak_REL39025
+File:intel/ibt-0291-0291.ddc
+Version: BT_GalePeak_REL39025
+
 Licence: Redistributable. See LICENCE.ibt_firmware for details
 
 File: rtl_bt/rtl8192ee_fw.bin
