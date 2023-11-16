@@ -1,3 +1,15 @@
+linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.9) lunar; urgency=medium
+
+  * System hang at suspend stress test with WCN6856 WiFi 6E - Qualcomm - 2R8DY (LP: #2042534)
+    - SAUCE: WCN6855 hw2.0: 1.1: add WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.30
+  * BT/WiFi coex stability issue on RTL8851BE/RTL8852BE (LP: #2042999)
+    - rtw89: 8852b: update format-1 fw to v0.29.29.1
+    - rtw89: 8852b: update fw to v0.29.29.3
+    - rtw89: 8852b: update fw to v0.29.29.4
+    - rtw89: 8852b: update fw to v0.29.29.5
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 16 Nov 2023 10:56:04 +0100
+
 linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.8) lunar; urgency=medium
 
   * NV31 XTX cannot boot into Ubuntu 22.04.3 Desktop with upstream(inbox) driver installed (LP: #2038745)
