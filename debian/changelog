@@ -1,3 +1,29 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.23) jammy; urgency=medium
+
+  * System hang at suspend stress test with WCN6856 WiFi 6E - Qualcomm - 2R8DY (LP: #2042534)
+    - SAUCE: WCN6855 hw2.0: 1.1: add WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.30
+  * BT/WiFi coex stability issue on RTL8851BE/RTL8852BE (LP: #2042999)
+    - rtw89: 8851b: update firmware to v0.29.41.1
+    - rtw89: 8851b: update fw to v0.29.41.2
+    - rtw89: 8851b: update fw to v0.29.41.3
+    - rtw89: 8852b: update fw to v0.29.29.4
+    - rtw89: 8852b: update fw to v0.29.29.5
+  * missing mei_vsc firmware for HM2172 and OV02E sensor (LP: #2042074)
+    - SAUCE: intel-vsc: add HM2172 and OV02E sensor
+  * i915: Update DMC, GuC, HuC fw for Meteor Lake (LP: #2036697)
+    - i915: update to GuC 70.8.0 and HuC 8.5.1 for MTL
+    - i915: Update MTL DMC to v2.13
+    - i915: add GSC 102.0.0.1655 for MTL
+    - i915: Update MTL DMC to v2.16
+    - i915: update MTL HuC to version 8.5.4
+    - i915: Update MTL DMC to v2.17
+  * New Intel MIPI IPU6 firmware available for MTL-P platform (LP: #2043580)
+    - SAUCE: Update IPU6EPMTL 20230925 firmware
+  * [Intel AX201] Direct firmware load for iwlwifi-so-a0-hr-b0-83.ucode failed with error -2 (LP: #2042716)
+    - iwlwifi: add a missing FW from core80-39 release
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 16 Nov 2023 11:25:37 +0100
+
 linux-firmware (20220329.git681281e4-0ubuntu3.22) jammy; urgency=medium
 
   * Update firmware for hwe-6.2/oem-6.5 kernel migrations (LP: #2029899)
