@@ -1,3 +1,16 @@
+linux-firmware (20230919.git3672ccab-0ubuntu2.5) mantic; urgency=medium
+
+  * Support for Intel Discrete Gale Peak2/BE200 (LP: #2028065)
+    - iwlwifi: add FWs for new GL and MA device types with multiple RF modules
+    - Intel Bluetooth: Update firmware file for Intel Bluetooth BE200
+    - Intel Bluetooth: Update firmware file for Intel Bluetooth BE200
+    - Intel Bluetooth: Update firmware file for Intel Bluetooth BE200
+  * Missing firmware for Intel CNVi AX211 on Intel Meteor Lake platform (LP: #2037390)
+    - linux-firmware: Add firmware file for Intel Bluetooth AX211
+    - Intel Bluetooth: Update firmware file for Intel Bluetooth Magnetor AX211
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 15 Dec 2023 13:49:08 +0100
+
 linux-firmware (20230919.git3672ccab-0ubuntu2.4) mantic; urgency=medium
 
   * New Intel MIPI IPU6 firmware available for MTL-P platform (LP: #2043580)
