@@ -1,3 +1,38 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.24) jammy; urgency=medium
+
+  * Missing CS35L41 firmware for HP G11 mWS models (LP: #2044150)
+    - cirrus: Add CS35L41 firmware for HP G11 models
+  * Support for Intel Discrete Gale Peak2/BE200 (LP: #2028065)
+    - iwlwifi: add FWs for new GL and MA device types with multiple RF modules
+    - Intel Bluetooth: Update firmware file for Intel Bluetooth BE200
+    - Intel Bluetooth: Update firmware file for Intel Bluetooth BE200
+    - Intel Bluetooth: Update firmware file for Intel Bluetooth BE200
+  * Missing CS35L41 firmware for Dell Oasis Models (LP: #2044158)
+    - cirrus: Add CS35L41 firmware for Dell Oasis Models
+  * Missing firmware for Intel CNVi AX211 on Intel Meteor Lake platform (LP: #2037390)
+    - iwlwifi: update cc/Qu/QuZ firmwares for core76-35 release
+    - iwlwifi: add new FWs from core78-32 release
+    - iwlwifi: update cc/Qu/QuZ firmwares for core80-39 release
+    - iwlwifi: add new FWs from core80-39 release
+    - linux-firmware: Update firmware file for Intel Bluetooth AX201
+    - linux-firmware: Update firmware file for Intel Bluetooth AX201
+    - linux-firmware: Update firmware file for Intel Bluetooth AX201
+    - linux-firmware: Update firmware file for Intel Bluetooth AX201
+    - linux-firmware: Update firmware file for Intel Bluetooth AX201
+    - linux-firmware: Update firmware file for Intel Bluetooth AX201
+    - linux-firmware: Update firmware file for Intel Bluetooth AX201
+    - linux-firmware: Update firmware file for Intel Bluetooth AX201
+    - linux-firmware: Update firmware file for Intel Bluetooth AX211
+    - linux-firmware: Update firmware file for Intel Bluetooth AX211
+    - linux-firmware: Update firmware file for Intel Bluetooth AX211
+    - linux-firmware: Update firmware file for Intel Bluetooth AX211
+    - linux-firmware: Update firmware file for Intel Bluetooth AX211
+    - linux-firmware: Add firmware file for Intel Bluetooth AX211
+    - Intel Bluetooth: Update firmware file for Intel Bluetooth Magnetor AX211
+    - linux-firmware: Update firmware file for Intel Bluetooth AX211
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 15 Dec 2023 13:54:14 +0100
+
 linux-firmware (20220329.git681281e4-0ubuntu3.23) jammy; urgency=medium
 
   * System hang at suspend stress test with WCN6856 WiFi 6E - Qualcomm - 2R8DY (LP: #2042534)
