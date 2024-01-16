@@ -1,3 +1,13 @@
+linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.10) lunar; urgency=medium
+
+  * Dell dock station WD22TB4 loses ether dev after reboot/power off (LP: #2048747)
+    - rtl_nic: update firmware of USB devices
+  * WCN6856 Wi-FI Unavailable and no function during suspend stress (LP: #2048977)
+    - ath11k: WCN6855 hw2.0: update board-2.bin
+    - ath11k: WCN6855 hw2.0: update to WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.36
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 16 Jan 2024 16:25:32 +0100
+
 linux-firmware (20230323.gitbcdcfbcf-0ubuntu1.9) lunar; urgency=medium
 
   * System hang at suspend stress test with WCN6856 WiFi 6E - Qualcomm - 2R8DY (LP: #2042534)
