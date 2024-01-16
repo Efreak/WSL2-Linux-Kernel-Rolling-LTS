@@ -1,3 +1,15 @@
+linux-firmware (20230919.git3672ccab-0ubuntu2.6) mantic; urgency=medium
+
+  * occasional wifi firmware loading failures: wiwlwifi: BE200: Failed to start RT ucode: -110 (LP: #2048853)
+    - iwlwifi: add new FWs from core83-55 release
+    - iwlwifi: fix for the new FWs from core83-55 release
+    - iwlwifi: update gl FW for core80-165 release
+  * WCN6856 Wi-FI Unavailable and no function during suspend stress (LP: #2048977)
+    - ath11k: WCN6855 hw2.0: update board-2.bin
+    - ath11k: WCN6855 hw2.0: update to WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.36
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 16 Jan 2024 16:16:22 +0100
+
 linux-firmware (20230919.git3672ccab-0ubuntu2.5) mantic; urgency=medium
 
   * Support for Intel Discrete Gale Peak2/BE200 (LP: #2028065)
