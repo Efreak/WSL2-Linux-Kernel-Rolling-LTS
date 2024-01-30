@@ -1,3 +1,15 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.26) jammy; urgency=medium
+
+  * Miscellaneous Ubuntu changes
+    - [Workflow] Add initial gitea workflow files
+    - SAUCE: [Workflow] check_whence.py: Update list of known files
+  * Revert "WCN6856 Wi-FI Unavailable and no function during suspend stress (LP: #2048977)"
+    - Revert "ath11k: WCN6855 hw2.0: update to WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.36"
+    - Revert "ath11k: WCN6855 hw2.0: update board-2.bin"
+    - Revert "ath11k: WCN6855 hw2.0: update board-2.bin"
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 30 Jan 2024 11:04:32 +0100
+
 linux-firmware (20220329.git681281e4-0ubuntu3.25) jammy; urgency=medium
 
   * Dell dock station WD22TB4 loses ether dev after reboot/power off (LP: #2048747)
