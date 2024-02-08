@@ -1,3 +1,31 @@
+linux-firmware (20230919.git3672ccab-0ubuntu2.7) mantic; urgency=medium
+
+  * Miscellaneous Ubuntu changes
+    - [Packaging] scripts: Fix shellcheck warnings
+    - [Workflow] Add initial gitea workflow file
+    - SAUCE: [Workflow] Disable markdownlint pre-commit hook
+    - SAUCE: [Workflow] check_whence.py: Update list of known files
+    - [Packaging] scripts/generate-changelog: Fix array initialization
+    - [Packaging] control: Add XSBC-Original-Maintainer field
+    - [Packaging] scripts/install-firmware: Fix installation of license files
+  * AMD phoenix/phoenix2 platforms facing amdgpu(PHX) hangs during stress loading (LP: #2051636)
+    - amdgpu: update PSP 13.0.4 firmware from 5.7 branch
+    - amdgpu: update GC 11.0.1 firmware from 5.7 branch
+    - amdgpu: update GC 11.0.4 firmware from 5.7 branch
+    - amdgpu: update PSP 13.0.11 firmware from 5.7 branch
+    - amdgpu: update GC 11.0.1 firmware
+    - amdgpu: update PSP 13.0.4 firmware
+    - amdgpu: update VCN 4.0.2 firmware
+    - amdgpu: update GC 11.0.4 firmware
+    - amdgpu: update PSP 13.0.11 firmware
+  * Update firmware for MT7921 in order to fix Framework 13 AMD 7040 (LP: #2049220)
+    - linux-firmware: update firmware for MT7921 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7921)
+  * WCN6856 Wi-FI Unavailable and no function during suspend stress (LP: #2048977)
+    - ath11k: WCN6855 hw2.0: update to WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.37
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 08 Feb 2024 14:37:18 +0100
+
 linux-firmware (20230919.git3672ccab-0ubuntu2.6) mantic; urgency=medium
 
   * occasional wifi firmware loading failures: wiwlwifi: BE200: Failed to start RT ucode: -110 (LP: #2048853)
