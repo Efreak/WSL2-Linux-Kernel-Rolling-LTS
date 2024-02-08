@@ -1,3 +1,46 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.27) jammy; urgency=medium
+
+  * AMD phoenix/phoenix2 platforms facing amdgpu(PHX) hangs during stress loading (LP: #2051636)
+    - amdgpu: update PSP 13.0.4 firmware for amd.5.5 release
+    - amdgpu: update PSP 13.0.11 firmware for amd.5.5 release
+    - amdgpu: update PSP 13.0.4 firmware from 5.7 branch
+    - amdgpu: update GC 11.0.1 firmware from 5.7 branch
+    - amdgpu: update GC 11.0.4 firmware from 5.7 branch
+    - amdgpu: update PSP 13.0.11 firmware from 5.7 branch
+    - amdgpu: update GC 11.0.1 firmware
+    - amdgpu: update PSP 13.0.4 firmware
+    - amdgpu: update VCN 4.0.2 firmware
+    - amdgpu: update GC 11.0.4 firmware
+    - amdgpu: update PSP 13.0.11 firmware
+  * Update firmware for MT7921 in order to fix Framework 13 AMD 7040 (LP: #2049220)
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7921)
+    - linux-firmware: update firmware for MT7921 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7921)
+    - linux-firmware: update firmware for MT7921 WiFi device
+    - linux-firmware: update firmware for MT7921 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7921)
+    - linux-firmware: update firmware for MT7921 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7921)
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7921)
+    - linux-firmware: update firmware for MT7921 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7921)
+    - linux-firmware: update firmware for MT7921 WiFi device
+    - linux-firmware: update firmware for MT7921 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7921)
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7921)
+    - linux-firmware: update firmware for MT7921 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7921)
+    - linux-firmware: update firmware for MT7921 WiFi device
+    - linux-firmware: update firmware for MT7921 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7921)
+  * WCN6856 Wi-FI Unavailable and no function during suspend stress (LP: #2048977)
+    - ath11k: WCN6855 hw2.0: update board-2.bin
+    - ath11k: WCN6855 hw2.0: update board-2.bin
+    - ath11k: WCN6855 hw2.0: update to WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.36
+    - ath11k: WCN6855 hw2.0: update to WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.37
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 08 Feb 2024 14:22:36 +0100
+
 linux-firmware (20220329.git681281e4-0ubuntu3.26) jammy; urgency=medium
 
   * Miscellaneous Ubuntu changes
