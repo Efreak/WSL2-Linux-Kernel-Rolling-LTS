@@ -1,3 +1,13 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.28) jammy; urgency=medium
+
+  * Missing firmware for AMD GPU GC 11.0.3 (LP: #2034103)
+    - amdgpu: update VCN 4.0.0 firmware for amd.5.5 release
+    - amdgpu: update VCN 4.0.0 firmware
+  * DP connection swap to break eDP behavior on AMD 7735U (LP: #2049758)
+    - SAUCE: Update DCN312 DMCUB firmware
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 09 Feb 2024 15:26:15 +0100
+
 linux-firmware (20220329.git681281e4-0ubuntu3.27) jammy; urgency=medium
 
   * AMD phoenix/phoenix2 platforms facing amdgpu(PHX) hangs during stress loading (LP: #2051636)
