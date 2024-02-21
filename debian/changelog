@@ -1,3 +1,11 @@
+linux-firmware (20230919.git3672ccab-0ubuntu2.9) mantic; urgency=medium
+
+  * Update firmware for MT7921 in order to fix Framework 13 AMD 7040 (LP: #2049220)
+    - linux-firmware: update firmware for MT7922 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7922)
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 21 Feb 2024 10:41:18 +0100
+
 linux-firmware (20230919.git3672ccab-0ubuntu2.8) mantic; urgency=medium
 
   * DP connection swap to break eDP behavior on AMD 7735U (LP: #2049758)
