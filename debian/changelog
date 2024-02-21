@@ -1,3 +1,20 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.29) jammy; urgency=medium
+
+  * Update firmware for MT7921 in order to fix Framework 13 AMD 7040 (LP: #2049220)
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7922)
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7922)
+    - linux-firmware: update firmware for MT7922 WiFi device
+    - linux-firmware: update firmware for MT7922 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7922)
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7922)
+    - linux-firmware: update firmware for MT7922 WiFi device
+    - linux-firmware: update firmware for MT7922 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7922)
+    - linux-firmware: update firmware for MT7922 WiFi device
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7922)
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 21 Feb 2024 10:32:57 +0100
+
 linux-firmware (20220329.git681281e4-0ubuntu3.28) jammy; urgency=medium
 
   * Missing firmware for AMD GPU GC 11.0.3 (LP: #2034103)
