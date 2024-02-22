@@ -62,7 +62,7 @@ clean:
 
 	# Ensure sanity checks are run when building packages from the
 	# git repo
-	if [ -d .git ] ; then \
+	if [ -d .git ] && [ -x /usr/bin/git ] ; then \
 	    $(MAKE) -f debian/rules check; \
 	fi
 
