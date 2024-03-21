@@ -1,3 +1,17 @@
+linux-firmware (20230919.git3672ccab-0ubuntu2.10) mantic; urgency=medium
+
+  * Miscellaneous Ubuntu changes
+    - [Workflow] Swich to actions/ubuntu-check-commit
+  * Intel Bluetooth AX201 needs firmware intel/ibt-0180-4150.sfi (LP: #2055283)
+    - Intel Bluetooth: Update firmware file for Intel Bluetooth Magnetor AX201
+    - Intel Bluetooth: Update firmware file for Magnetor Intel Bluetooth AX203
+    - Intel Bluetooth: Update firmware file for Magnetor Intel Bluetooth AX203
+    - Intel Bluetooth: Update firmware file for Magnetor Intel Bluetooth AX203
+  * add the updated navi3.x DMCUB FW (ver 0x07002600) to 22.04 Jammy (LP: #2053277)
+    - amdgpu: update DMCUB to v0.0.203.0 for DCN314 and DCN32
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 21 Mar 2024 08:59:16 +0100
+
 linux-firmware (20230919.git3672ccab-0ubuntu2.9) mantic; urgency=medium
 
   * Update firmware for MT7921 in order to fix Framework 13 AMD 7040 (LP: #2049220)
