@@ -1,3 +1,20 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.31) jammy; urgency=medium
+
+  * Fix the RTL8852CE BT FW Crash based on SER false alarm (LP: #2060904)
+    - rtw89: 8852c: update fw to v0.27.56.14
+  * vp9 hw decode broken on modern AMD apus, needs amdgpu update (LP: #2058830)
+    - amdgpu: Update VCN firmware binaries
+  * Add Cirrus Logic CS35L56 amplifier support (LP: #2062135)
+    - linux-firmware: Add firmware for Cirrus CS35L56 for various HP laptops
+  * Fix system hang while entering suspend with AMD Navi3x graphics (LP: #2063417)
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+  * Add support of TAS2781 amp of audio (LP: #2064064)
+    - ASoC: tas2781: Add dsp firmware for different laptops
+    - ASoC: tas2781: Add dsp firmware for Thinkpad ICE-1 laptop
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 06 May 2024 10:46:30 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.30) jammy; urgency=medium
 
   * Miscellaneous Ubuntu changes
