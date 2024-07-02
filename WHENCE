@@ -7873,3 +7873,11 @@ Driver: isp - Image Signal Processor (ISP) device
 File: amdgpu/isp_4_1_1.bin
 
 License: Redistributable. See LICENSE.amdisp for details
+
+--------------------------------------------------------------------------
+
+Driver: ish - Intel Integrated Sensor Hub
+File: intel/ish/ish_lnlm.bin
+Version: 5.8.0.7716
+
+License: Redistributable. See LICENCE.ish for details
