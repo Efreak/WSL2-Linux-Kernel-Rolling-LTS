@@ -78,24 +78,14 @@ def main():
     known_files = set(name for name in whence_list if not name.endswith("/")) | set(
         [
             ".gitea/workflows/pr_check.yaml",
-            ".gitignore",
-            ".codespell.cfg",
-            ".gitlab-ci.yml",
             ".pre-commit-config.yaml",
-            "build_packages.py",
             "check_whence.py",
             "configure",
             "Makefile",
-            "README.md",
+            "README",
             "copy-firmware.sh",
             "WHENCE",
             "WHENCE.ubuntu",
-            "Dockerfile",
-            "contrib/templates/debian.changelog",
-            "contrib/templates/debian.control",
-            "contrib/templates/debian.copyright",
-            "contrib/templates/rpm.spec",
-            "contrib/process_linux_firmware.py",
         ]
     )
     known_prefixes = set(name for name in whence_list if name.endswith("/"))
