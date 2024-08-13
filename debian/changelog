@@ -1,3 +1,70 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.32) jammy; urgency=medium
+
+  * Failed to detect Wireless LAN device (LP: #2073108)
+    - ath10k: QCA6174 hw3.0: update firmware-6.bin to WLAN.RM.4.4.1-00288-QCARMSWPZ-1
+    - ath10k: QCA6174 hw3.0: update firmware-6.bin to WLAN.RM.4.4.1-00309-
+    - ath10k: QCA6174 hw3.0: update board-2.bin
+    - ath10k: QCA6174 hw3.0: update board-2.bin
+  * Add new firmwares for 6.8 hwe kernel (LP: #2076180)
+    - SAUCE: check_whence.py: Sync to Noble
+    - SAUCE: check_whence.py: Remove non-existing files from known_files list
+    - WHENCE: comment out duplicate MediaTek firmware
+    - WHENCE: remove duplicate File entries
+    - qcom: add firmware files for Adreno a220
+    - qcom: add firmware files for Adreno A200
+    - amdgpu: updated aldebaran firmware for amd-5.4
+    - amdgpu: update aldebaran firmware for amd.5.5 release
+    - amdgpu: update aldebaran firmware from 5.7 branch
+    - amdgpu: update aldebaran firmware
+    - linux-firmware: add firmware for MT7981
+    - linux-firmware: add firmware for MT7996
+    - linux-firmware: Update AMD SEV firmware
+    - nvidia: add GSP-RM version 535.113.01 firmware images
+    - powervr: add firmware for Imagination Technologies AXE-1-16M GPU
+    - cirrus: Add firmware file for cs42l43
+    - amdgpu: Add GC 9.4.3 firmware
+    - amdgpu: add PSP 13.0.6 firmware
+    - amdgpu: add SMU 13.0.6 firmware
+    - amdgpu: add SDMA 4.4.2 firmware
+    - amdgpu: add VCN 4.0.3 firmware
+    - amdgpu: add GC 11.0.1 rlc_1 firmware
+    - amdgpu: add GC 11.5.0 firmware
+    - amdgpu: add PSP 14.0.0  firmware
+    - amdgpu: add SDMA 6.1.0 firmware
+    - amdgpu: add VCN 4.0.5 firmware
+    - amdgpu: add VPE 6.1.0 firmware
+    - amdgpu: add DMCUB 3.5 firmware
+    - ath12k: add new driver and firmware for WCN7850
+    - brcm: rename Rock960 NVRAM to AP6356S and link devices to it
+    - Link some devices that ship with the AW-CM256SM
+    - WHENCE: Correct dangling symlinks
+    - WHENCE: Fix the dangling symlinks fix
+    - brcm: Add nvram for the Asus TF103C tablet
+    - brcm: Add nvram for the Xiaomi Mi Pad 2 tablet
+    - brcm: Add nvram for Lenovo Yoga Tablet 2 830F/L and 1050F/L tablets
+    - brcm: add symlink for Pi Zero 2 W NVRAM file
+    - brcm: Add nvram for the Lenovo Yoga Book X90F / X90L convertible
+    - brcm: Add symlinks from Pine64 devices to AW-CM256SM.txt
+    - WHENCE: add symlink for BananaPi M64
+    - brcm: Add brcmfmac43430-sdio.xxx.txt nvram for the Chuwi Hi8 (CWI509) tablet
+    - brcm: Add nvram for the Asus Memo Pad 7 ME176C tablet
+    - brcm: Add nvram for the Acer Iconia One 7 B1-750 tablet
+  * Regression on Linux 6.8.0-38: Bluetooth adapter (Intel AX200) stops working after a few suspend/resume cycles (LP: #2073047)
+    - linux-firmware: Update firmware file for Intel Bluetooth AX200
+    - linux-firmware: Update firmware file for Intel Bluetooth AX200
+    - linux-firmware: Update firmware file for Intel Bluetooth AX200
+    - linux-firmware: Update firmware file for Intel Bluetooth AX200
+    - linux-firmware: Update firmware file for Intel Bluetooth AX200
+    - linux-firmware: Update firmware file for Intel Bluetooth AX200
+    - linux-firmware: Update firmware file for Intel Bluetooth AX200
+    - linux-firmware: Update firmware file for Intel Bluetooth AX200
+    - linux-firmware: Update firmware file for Intel Bluetooth AX200
+    - Intel Bluetooth: Update firmware file for Intel Bluetooth AX200
+  * Miscellaneous Ubuntu changes
+    - [Packaging]: scripts/create-quilt-series: Correctly handle file renames and spaces
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 13 Aug 2024 11:49:20 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.31) jammy; urgency=medium
 
   * Fix the RTL8852CE BT FW Crash based on SER false alarm (LP: #2060904)
