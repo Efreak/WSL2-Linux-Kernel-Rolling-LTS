@@ -35,6 +35,10 @@ install-indep:
 	cp LICEN[CS]E* GPL-[23] $(license_dir)
 	debian/scripts/remove-firmware $(license_dir)
 
+	# De-dup firmwares, i.e., if there are duplicate firmware files,
+	# keep only one and create symlinks for the others
+	debian/scripts/symlink-duplicates $(firm_dir)
+
 	# Check for dangling symlinks
 	debian/scripts/check-symlinks $(dest_dir)
 
