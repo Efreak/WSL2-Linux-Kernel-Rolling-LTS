@@ -1,0 +1,1 @@
+debian/hooks/* usr/share/initramfs-tools/hooks/

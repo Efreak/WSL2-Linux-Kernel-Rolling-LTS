@@ -46,6 +46,7 @@ binary-indep: install-indep
 	dh_testdir
 	dh_testroot
 
+	dh_install -i
 	dh_installchangelogs -i
 	dh_installdocs -i
 	dh_compress -i
