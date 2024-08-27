@@ -1,3 +1,15 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.33) jammy; urgency=medium
+
+  * Error: out of memory while booting after installing the linux-firmware in proposed (LP: #2077490)
+    - [Packaging] De-dup firmware files
+    - [Packaging] Add initramfs-hook to de-dup firmware files
+  * Add more region support of QCOM WiFi WCN7850 (LP: #2077296)
+    - ath12k: WCN7850 hw2.0: update board-2.bin
+  * [SRU]QAT: Add 402xx (CPM2.0c) firmware for Sierra forest and Granite rapids (LP: #2073525)
+    - linux-firmware: add firmware for qat_402xx devices
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 27 Aug 2024 08:30:33 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.32) jammy; urgency=medium
 
   * Failed to detect Wireless LAN device (LP: #2073108)
