@@ -1,3 +1,25 @@
+linux-firmware (20240318.git3b128b60-0ubuntu2.3) noble; urgency=medium
+
+  * Miscellaneous Ubuntu changes
+    - [Packaging]: scripts/create-quilt-series: Correctly handle file renames and spaces
+  * Missing Huc/Gsc support for Intel GFX Xe driver for Lunar Lake (LP: #2077112)
+    - xe: Add LNL HuC 9.4.13
+    - xe: Add GSC 104.0.0.1161 for LNL
+    - xe: Add BMG HuC 8.2.10
+    - xe: Add GuC v70.29.2 for LNL
+    - xe: First GuC release v70.29.2 for BMG
+  * Add more region support of QCOM WiFi WCN7850 (LP: #2077296)
+    - ath12k: WCN7850 hw2.0: update board-2.bin
+  * Missing firmware for Intel(R) Wi-Fi 7 BE200 320MHz (LP: #2077509)
+    - iwlwifi: add gl FW for core87-44 release
+    - iwlwifi: add gl FW for core89-58 release
+  * [SRU]QAT: Add 402xx (CPM2.0c) firmware for Sierra forest and Granite rapids (LP: #2073525)
+    - linux-firmware: add firmware for qat_402xx devices
+  * Support Intel IPU7 MIPI camera (LP: #2071821)
+    - SAUCE: intel: Add IPU7 firmware
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 27 Aug 2024 09:48:48 +0200
+
 linux-firmware (20240318.git3b128b60-0ubuntu2.2) noble; urgency=medium
 
   * CS42L43 and CS35L56 for soundwire on Intel LNL/ARL (LP: #2069412)
