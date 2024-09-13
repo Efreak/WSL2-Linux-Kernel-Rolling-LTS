@@ -1,3 +1,18 @@
+linux-firmware (20240318.git3b128b60-0ubuntu2.4) noble; urgency=medium
+
+  * Update mt7925 BT FW to avoid  bluetooth_obex_send failed  (LP: #2079024)
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7925)
+  * Missing DMC firmware for Xe driver for Intel BattleMage (LP: #2080214)
+    - i915: Add BMG DMC v2.06
+  * Add firmware for Cirrus CS35L54 (LP: #2080371)
+    - cirrus: cs35l56: Add firmware for Cirrus CS35L54 for some HP laptops
+  * Integrated Sensor Hub (ISH) support for Intel Lunar Lake platform (LP: #2071698)
+    - linux-firmware: Add ISH firmware file for Intel Lunar Lake platform
+  * Updating firmware disabled QCOM WiFi WCN7850 on T14 Gen5 AMD (LP: #2080428)
+    - SAUCE: Revert "ath12k: WCN7850 hw2.0: update board-2.bin"
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 13 Sep 2024 10:49:04 +0200
+
 linux-firmware (20240318.git3b128b60-0ubuntu2.3) noble; urgency=medium
 
   * Miscellaneous Ubuntu changes
