@@ -1,3 +1,12 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.34) jammy; urgency=medium
+
+  * Update mt7925 BT FW to avoid  bluetooth_obex_send failed  (LP: #2079024)
+    - linux-firmware: update firmware for mediatek bluetooth chip (MT7925)
+  * Updating firmware disabled QCOM WiFi WCN7850 on T14 Gen5 AMD (LP: #2080428)
+    - SAUCE: Revert "ath12k: WCN7850 hw2.0: update board-2.bin"
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 13 Sep 2024 11:00:09 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.33) jammy; urgency=medium
 
   * Error: out of memory while booting after installing the linux-firmware in proposed (LP: #2077490)
