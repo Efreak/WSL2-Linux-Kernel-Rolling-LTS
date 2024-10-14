@@ -1,3 +1,9 @@
+linux-firmware (20240913.gita34e7a5f-0ubuntu2.0) oracular; urgency=medium
+
+  * Initial dummy SRU release.
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 14 Oct 2024 11:50:51 +0200
+
 linux-firmware (20240913.gita34e7a5f-0ubuntu2) oracular; urgency=medium
 
   * Miscellaneous Ubuntu changes
