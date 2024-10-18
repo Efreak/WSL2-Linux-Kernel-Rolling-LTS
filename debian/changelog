@@ -1,3 +1,12 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.35) jammy; urgency=medium
+
+  * Most Meteor Lake machines fail to boot into desktop after upgrading to the -48 kernel. (LP: #2084766)
+    - i915: update DG2 GuC to v70.8.0
+    - i915: Add GuC v70.13.1 for DG2, TGL, ADL-P and MTL
+    - i915: Add GuC v70.20.0 for ADL-P, DG1, DG2, MTL and TGL
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 18 Oct 2024 07:13:05 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.34) jammy; urgency=medium
 
   * Update mt7925 BT FW to avoid  bluetooth_obex_send failed  (LP: #2079024)
