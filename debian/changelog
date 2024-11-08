@@ -1,3 +1,17 @@
+linux-firmware (20240913.gita34e7a5f-0ubuntu2.1) oracular; urgency=medium
+
+  * Support Mediatek MT7920e (LP: #2076073)
+    - linux-firmware: add firmware for MT7920
+    - linux-firmware: add firmware for MediaTek Bluetooth chip (MT7920)
+  * Fix regression and add more region support of QCOM WiFi WCN7850 (LP: #2084504)
+    - ath12k: WCN7850 hw2.0: update board-2.bin
+  * Missing CS35L56 sof firmware for Dell Bolan platform (LP: #2077829)
+    - SAUCE: cirrus: cs35l56: Add firmware for Cirrus CS35L56 for various Dell laptops
+  * [SRU][N/O/P] Add BT firmware of Intel BlazarI core (LP: #2086749)
+    - linux-firmware: Update firmware file for Intel BlazarI core
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 08 Nov 2024 08:13:36 +0100
+
 linux-firmware (20240913.gita34e7a5f-0ubuntu2.0) oracular; urgency=medium
 
   * Initial dummy SRU release.
