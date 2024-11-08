@@ -1,3 +1,10 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.36) jammy; urgency=medium
+
+  * Fix regression and add more region support of QCOM WiFi WCN7850 (LP: #2084504)
+    - ath12k: WCN7850 hw2.0: update board-2.bin
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 08 Nov 2024 09:51:14 +0100
+
 linux-firmware (20220329.git681281e4-0ubuntu3.35) jammy; urgency=medium
 
   * Most Meteor Lake machines fail to boot into desktop after upgrading to the -48 kernel. (LP: #2084766)
