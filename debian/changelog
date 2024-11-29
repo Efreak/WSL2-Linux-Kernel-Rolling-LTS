@@ -1,3 +1,17 @@
+linux-firmware (20240913.gita34e7a5f-0ubuntu2.2) oracular; urgency=medium
+
+  * Missing Bluetooth firmware for Intel WiFi 7 AX211/BE200/BE201 (LP: #2085538)
+    - linux-firmware: Update firmware file for Intel BlazarU core
+  * Don't compress binary deb packages (LP: #2087528)
+    - [Packaging] rules: Don't compress the binary packages
+  * firmware files for the Cirrus CS35L54 and CS35L56 codecs (LP: #2089207)
+    - cirrus: cs35l56: Add firmware for Cirrus Amps for some HP laptops
+    - cirrus: cs35l56: Update firmware for Cirrus Amps for some HP laptops
+  * Poor bluetooth performance on Lenovo X13s (LP: #2089357)
+    - QCA: Add 22 bluetooth firmware nvm files for QCA2066
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 29 Nov 2024 11:45:49 +0100
+
 linux-firmware (20240913.gita34e7a5f-0ubuntu2.1) oracular; urgency=medium
 
   * Support Mediatek MT7920e (LP: #2076073)
