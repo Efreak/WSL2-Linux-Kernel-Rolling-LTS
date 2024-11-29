@@ -1,3 +1,20 @@
+linux-firmware (20240318.git3b128b60-0ubuntu2.6) noble; urgency=medium
+
+  * Missing Bluetooth firmware for Intel WiFi 7 AX211/BE200/BE201 (LP: #2085538)
+    - Intel Bluetooth: Update firmware file for Intel Bluetooth BE200
+    - linux-firmware: Update firmware file for Intel BlazarU core
+    - linux-firmware: Update firmware file for Intel BlazarU core
+    - linux-firmware: Update firmware file for Intel BlazarU core
+    - linux-firmware: Update firmware file for Intel BlazarU core
+  * Don't compress binary deb packages (LP: #2087528)
+    - [Packaging] rules: Don't compress the binary packages
+  * firmware files for the Cirrus CS35L54 and CS35L56 codecs (LP: #2089207)
+    - cirrus: cs35l56: Add firmware for Cirrus CS35L56 for various ASUS laptops
+    - cirrus: cs35l56: Add firmware for Cirrus Amps for some HP laptops
+    - cirrus: cs35l56: Update firmware for Cirrus Amps for some HP laptops
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 29 Nov 2024 11:50:12 +0100
+
 linux-firmware (20240318.git3b128b60-0ubuntu2.5) noble; urgency=medium
 
   * Add support for GC 11.5.2 in amdgpu (LP: #2080634)
