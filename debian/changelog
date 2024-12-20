@@ -1,3 +1,10 @@
+linux-firmware (20240913.gita34e7a5f-0ubuntu2.4) oracular; urgency=medium
+
+  * Add AMD Navi44/48 support (LP: #2092225)
+    - amdgpu: update dmcub 0.0.246.0 firmware
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 20 Dec 2024 15:34:01 +0100
+
 linux-firmware (20240913.gita34e7a5f-0ubuntu2.3) oracular; urgency=medium
 
   * Intel(R) Wi-Fi 7 BE201 320MHz: Direct firmware load for iwlwifi-bz-b0-gf-a0-*.ucode failed with error -2 (LP: #2085547)
