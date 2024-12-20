@@ -1,3 +1,25 @@
+linux-firmware (20240913.gita34e7a5f-0ubuntu2.3) oracular; urgency=medium
+
+  * Intel(R) Wi-Fi 7 BE201 320MHz: Direct firmware load for iwlwifi-bz-b0-gf-a0-*.ucode failed with error -2 (LP: #2085547)
+    - iwlwifi: add gl/Bz FW for core91-69 release
+    - iwlwifi: add Bz-gf FW for core91-69 release
+    - iwlwifi: add Bz-gf FW for core89-91 release
+  * Support cs42l43 on some platforms (LP: #2089644)
+    - cirrus: cs35l56: Add firmware for Cirrus CS35L56 for various Dell laptops
+  * Add AMD Navi44/48 support (LP: #2092225)
+    - amdgpu: add gc 12.0.0 firmware
+    - amdgpu: add psp 14.0.2 firmware
+    - amdgpu: add sdma 7.0.0 firmware
+    - amdgpu: add smu 13.0.14 firmware
+    - amdgpu: add smu 14.0.2 firmware
+    - amdgpu: add gc 12.0.1 firmware
+    - amdgpu: add psp 14.0.3 firmware
+    - amdgpu: add sdma 7.0.1 firmware
+    - amdgpu: add smu 14.0.3 firmware
+    - amdgpu: add vcn 5.0.0 firmware
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 20 Dec 2024 11:31:19 +0100
+
 linux-firmware (20240913.gita34e7a5f-0ubuntu2.2) oracular; urgency=medium
 
   * Missing Bluetooth firmware for Intel WiFi 7 AX211/BE200/BE201 (LP: #2085538)
