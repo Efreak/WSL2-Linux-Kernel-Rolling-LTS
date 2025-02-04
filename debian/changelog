@@ -1,3 +1,20 @@
+linux-firmware (20240913.gita34e7a5f-0ubuntu2.5) oracular; urgency=medium
+
+  * [SRU] Introduce support for RTL8125BPH 2.5 GbE controller. (LP: #2092384)
+    - rtl_nic: add firmware rtl8125bp-2
+  * With OLED panel attached to amdgpu the glxgear fps is too low (LP: #2093400)
+    - amdgpu: update DMCUB to v0.0.233.0 DCN351
+    - amdgpu: DMCUB updates forvarious AMDGPU ASICs
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+    - amdgpu: update DMCUB to v9.0.10.0 for DCN351
+    - amdgpu: update dmcub 0.0.246.0 firmware
+  * MT7925 controller timeout during Suspend stress test (LP: #2095279)
+    - linux-firmware: update firmware for MT7925 WiFi device
+  * No sound output from one of the speaker on HP ZBook[cs35l56] (LP: #2095334)
+    - cirrus: cs35l56: Correct some links to address the correct amp instance
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 04 Feb 2025 10:05:12 +0100
+
 linux-firmware (20240913.gita34e7a5f-0ubuntu2.4) oracular; urgency=medium
 
   * Add AMD Navi44/48 support (LP: #2092225)
