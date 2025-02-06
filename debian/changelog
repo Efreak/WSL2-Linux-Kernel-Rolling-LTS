@@ -1,4 +1,4 @@
-linux-firmware (20240318.git3b128b60-0ubuntu2.8) noble; urgency=medium
+linux-firmware (20240318.git3b128b60-0ubuntu2.10) noble; urgency=medium
 
   * [SRU] Introduce support for RTL8125BPH 2.5 GbE controller. (LP: #2092384)
     - rtl_nic: add firmware rtl8125bp-2
@@ -21,6 +21,11 @@ linux-firmware (20240318.git3b128b60-0ubuntu2.8) noble; urgency=medium
     - realtek: rt1320: Add patch firmware of MCU
   * No sound output from one of the speaker on HP ZBook[cs35l56] (LP: #2095334)
     - cirrus: cs35l56: Correct some links to address the correct amp instance
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 06 Feb 2025 17:06:58 +0100
+
+linux-firmware (20240318.git3b128b60-0ubuntu2.9) noble; urgency=medium
+
   * Add firmware for 6.11 HWE kernel (LP: #2097240)
     - ath10k: WCN3990: hw1.0: move firmware back from qcom/ location
     - ath10k: WCN3990: hw1.0: add qcm2290 firmware API file
@@ -36,7 +41,7 @@ linux-firmware (20240318.git3b128b60-0ubuntu2.8) noble; urgency=medium
     Add firmware for 6.11 HWE kernel (LP: #2097240)
     - QCA: Add 22 bluetooth firmware nvm files for QCA2066
 
- -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 04 Feb 2025 10:10:20 +0100
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 06 Feb 2025 16:49:52 +0100
 
 linux-firmware (20240318.git3b128b60-0ubuntu2.7) noble; urgency=medium
 
