@@ -1,3 +1,22 @@
+linux-firmware (20240318.git3b128b60-0ubuntu2.9) noble; urgency=medium
+
+  * Add firmware for 6.11 HWE kernel (LP: #2097240)
+    - ath10k: WCN3990: hw1.0: move firmware back from qcom/ location
+    - ath10k: WCN3990: hw1.0: add qcm2290 firmware API file
+    - ath11k: QCA2066 hw2.1: add board-2.bin
+    - ath11k: QCA2066 hw2.1: add to WLAN.HSP.1.1-03926.13-QCAHSPSWPL_V2_SILICONZ_CE-2.52297.3
+    - rename rtl8723bs_config-OBDA8723.bin -> rtl_bt/rtl8723bs_config.bin
+    - rtl_bt: Add firmware file for the the RTL8723CS Bluetooth part
+    - rtw88: Add RTL8703B firmware v11.0.0
+    - rtw89: 8922a: add firmware v0.35.18.0
+    - iwlwifi: add ty/So/Ma firmwares for core87-44 release
+    - iwlwifi: add ty/So/Ma firmwares for core88-87 release
+  * Poor bluetooth performance on Lenovo X13s (LP: #2089357) //
+    Add firmware for 6.11 HWE kernel (LP: #2097240)
+    - QCA: Add 22 bluetooth firmware nvm files for QCA2066
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 06 Feb 2025 16:49:52 +0100
+
 linux-firmware (20240318.git3b128b60-0ubuntu2.7) noble; urgency=medium
 
   * Intel(R) Wi-Fi 7 BE201 320MHz: Direct firmware load for iwlwifi-bz-b0-gf-a0-*.ucode failed with error -2 (LP: #2085547)
