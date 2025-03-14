@@ -1,3 +1,40 @@
+linux-firmware (20240318.git3b128b60-0ubuntu2.11) noble; urgency=medium
+
+  * Update new FW for AMD ISP (LP: #2097336)
+    - amdgpu: Update ISP FW for isp v4.1.1
+    - amdgpu: Update ISP FW for isp v4.1.1
+    - amdgpu: Update ISP FW for isp v4.1.1
+  * [Enablement]  TI AMP TAS2781 Enablement (LP: #2098176)
+    - ASoC: tas2781: Add dsp firmware for new projects
+    - ASoC: tas2781: Add regbin firmware by index for single device
+    - ASoC: tas2781: Update dsp firmware for Gemtree project
+  * [SRU] Add amdnpu firmware (LP: #2098979)
+    - upstream amdnpu firmware
+  * Prevent MT7920 from waking up to L0 during s2idle (LP: #2100740)
+    - linux-firmware: update firmware for MT7920 WiFi device
+  * Update amdgpu FW for GC 11.5.1 (LP: #2100769)
+    - amdgpu: update SDMA 6.1.1 firmware
+    - amdgpu: update GC 11.5.1 firmware
+    - amdgpu: update GC 11.5.1 firmware
+    - amdgpu: update gc 11.5.1 firmware
+    - amdgpu: update PSP 14.0.1 firmware
+    - amdgpu: update PSP 14.0.1 firmware
+    - amdgpu: update psp 14.0.1 firmware
+    - amdgpu: update VPE 6.1.1 firmware
+    - amdgpu: update vpe 6.1.1 firmware
+    - amdgpu: update VCN 4.0.6 firmware
+    - amdgpu: update VCN 4.0.6 firmware
+    - amdgpu: update vcn 4.0.6 firmware
+    - amdgpu: update vcn 4.0.6 firmware
+    - amdgpu: update vcn 4.0.6 firmware
+  * Dell AIO of Intel ARL platform may hang after playing video streaming (LP: #2101841)
+    - i915: Add GuC v70.29.2 for ADL-P, DG1, DG2, MTL, and TGL
+    - i915: Update GUC to v70.36.0 for ADL-P, DG1, DG2, MTL, TGL
+  * The GSC firmware load failed on Intel ARL platforms (LP: #2102196)
+    - i915: Update MTL/ARL GSC to v102.1.15.1926
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 14 Mar 2025 14:30:45 +0100
+
 linux-firmware (20240318.git3b128b60-0ubuntu2.10) noble; urgency=medium
 
   * [SRU] Introduce support for RTL8125BPH 2.5 GbE controller. (LP: #2092384)
