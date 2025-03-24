@@ -1,3 +1,24 @@
+linux-firmware (20250324.git710a336b-0ubuntu1) plucky; urgency=medium
+
+  * Miscellaneous Ubuntu changes
+    - Rebase to upstream commit 710a336b31981773a3a16e7909fd83daeaec9db1
+      Rebase against git://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+      - amdgpu: DMCUB updates for various ASICs
+      - qcom: Add Audio firmware for Lenovo T14s
+      - qcom: Add Audio firmware for Lenovo Slim 7x
+      - linux-firmware: Update firmware file for Intel BlazarI core
+      - copy-firmware: add usage help text
+      - copy-firmware: make script smarter about bad parameters
+      - copy-firmware: fail gracefully if moreutils parallel is installed
+      - mediatek: Add MT8188 SCP firmware
+      - qcom: Add DSP firmware for QCS8300 platform
+      - cirrus: Add cs35l56 firmware symlinks for Asus UM5606KA
+      - cirrus: cs35l41: Add Firmware for various HP Laptops using CS35L41 HDA
+      - amdgpu: update dcn 3.5 firmware to 0.1.0.0
+      - amdgpu: update dcn 4.01 firmware to 0.1.3.0
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 24 Mar 2025 17:44:00 +0100
+
 linux-firmware (20250317.git1d4c88ee-0ubuntu1) plucky; urgency=medium
 
   * Miscellaneous Ubuntu changes
