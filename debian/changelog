@@ -1,3 +1,17 @@
+linux-firmware (20240913.gita34e7a5f-0ubuntu2.7) oracular; urgency=medium
+
+  * Support wifi 6GHz for Philippines on Qualcomm WCN6856 (LP: #2102200)
+    - SAUCE: WCN6855 hw2.0: update board-2.bin
+  * [SRU] enable cs42l43 and cs35l56 audio on Intel LNL (LP: #2106394)
+    - cirrus: cs35l56: Add firmware for Cirrus CS35L56 for a Lenovo Laptop
+    - cirrus: cs35l56: Add and update firmware for various Cirrus CS35L54 and CS35L56 laptops
+  * Add support for QAT Gen5 device with the 420xx (CPM2.2) firmware (LP: #2106436)
+    - linux-firmware: add firmware for qat_420xx devices
+  * Fix amplifier cs35l56 dsp fw name for HP LAPZ platform (LP: #2106802)
+    - cirrus: cs35l56: Correct filenames of SSID 103c8e1b and 103c8e1c
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 17 Apr 2025 08:11:10 +0200
+
 linux-firmware (20240913.gita34e7a5f-0ubuntu2.6) oracular; urgency=medium
 
   * Update new FW for AMD ISP (LP: #2097336)
