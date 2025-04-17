@@ -8860,3 +8860,10 @@ File: dell/ish/ish_lnlm_39ceeaf8_58.7727.0.bin
 Link: intel/ish/ish_lnlm_39ceeaf8.bin -> ../../dell/ish/ish_lnlm_39ceeaf8_58.7727.0.bin
 
 License: Redistributable. See LICENSE.dell for details
+
+---------------------------------------------------------------------------
+
+Driver: qcs9100 - Qualcomm QUPv3 firmware image file
+File: qcom/sa8775p/qupv3fw.elf
+
+License: Redistributable. See LICENSE.qcom and qcom/NOTICE.txt for details
