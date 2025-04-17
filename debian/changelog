@@ -1,3 +1,12 @@
+linux-firmware (20250317.git1d4c88ee-0ubuntu1.1) plucky; urgency=medium
+
+  * Support wifi 6GHz for Philippines on Qualcomm WCN6856 (LP: #2102200)
+    - SAUCE: WCN6855 hw2.0: update board-2.bin
+  * Fix amplifier cs35l56 dsp fw name for HP LAPZ platform (LP: #2106802)
+    - cirrus: cs35l56: Correct filenames of SSID 103c8e1b and 103c8e1c
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 17 Apr 2025 08:03:51 +0200
+
 linux-firmware (20250317.git1d4c88ee-0ubuntu1.0) plucky; urgency=medium
 
   * Initial dummy SRU release.
