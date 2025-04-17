@@ -1,3 +1,11 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.37) jammy; urgency=medium
+
+  * Support wifi 6GHz for Philippines on Qualcomm WCN6856 (LP: #2102200)
+    - ath11k: WCN6855 hw2.0: update board-2.bin
+    - SAUCE: WCN6855 hw2.0: update board-2.bin
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 17 Apr 2025 08:18:54 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.36) jammy; urgency=medium
 
   * Fix regression and add more region support of QCOM WiFi WCN7850 (LP: #2084504)
