@@ -1,3 +1,42 @@
+linux-firmware (20240318.git3b128b60-0ubuntu2.12) noble; urgency=medium
+
+  * Add support for Realtek 8852BE-VT[10ec:b520] (LP: #2103768)
+    - rtw89: 8852bt: add firmware 0.29.91.0
+    - rtw89: 8852bt: update fw to v0.29.110.0
+    - rtw89: 8852bt: update fw to v0.29.122.0 and BB parameter to 07
+  * Support wifi 6GHz for Philippines on Qualcomm WCN6856 (LP: #2102200)
+    - ath11k: WCN6855 hw2.0: update board-2.bin
+    - SAUCE: WCN6855 hw2.0: update board-2.bin
+  * Support GPU driver on Qualcomm QCS6490 / SA8775 (LP: #2105425)
+    - qcom: add gpu firmwares for sa8775p chipset
+    - qcom: update gpu firmwares for qcm6490 chipset
+    - qcom: Add link for QCS6490 GPU firmware
+  * [SRU] enable cs42l43 and cs35l56 audio on Intel LNL (LP: #2106394)
+    - cirrus: cs35l56: Add firmware for Cirrus CS35L56 for a Lenovo Laptop
+    - cirrus: cs35l56: Update firmware for Cirrus CS35L56 for various ASUS laptops
+    - cirrus: cs35l56: Update firmware for Cirrus CS35L56 for ASUS UM5606 laptop
+    - cirrus: cs35l56: Add and update firmware for various Cirrus CS35L54 and CS35L56 laptops
+  * Add support for QAT Gen5 device with the 420xx (CPM2.2) firmware (LP: #2106436)
+    - linux-firmware: add firmware for qat_420xx devices
+  * Fix amplifier cs35l56 dsp fw name for HP LAPZ platform (LP: #2106802)
+    - cirrus: cs35l56: Correct filenames of SSID 103c8e1b and 103c8e1c
+  * /sys/power/suspend_stats/total_hw_sleep not increased after suspend/resume on AMD GPU of DCN 3.5 (LP: #2103582)
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+    - amdgpu: update DMCUB to v0.0.224.0 for Various AMDGPU Asics
+    - amdgpu: update DMCUB to v0.0.225.0 for Various AMDGPU Asics
+    - amdgpu: update DMCUB to v0.0.227.0 for DCN35 and DCN351
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+    - amdgpu: DMCUB updates forvarious AMDGPU ASICs
+    - amdgpu: DMCUB DCN35 update
+    - amdgpu: DMCUB updates forvarious AMDGPU ASICs
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+    - amdgpu: update dmcub 0.0.246.0 firmware
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 17 Apr 2025 08:14:44 +0200
+
 linux-firmware (20240318.git3b128b60-0ubuntu2.11) noble; urgency=medium
 
   * Update new FW for AMD ISP (LP: #2097336)
