@@ -1,3 +1,21 @@
+linux-firmware (20240318.git3b128b60-0ubuntu2.13) noble; urgency=medium
+
+  * [SRU] Fix hardware error 0x85 of WCN785x bluetooth (LP: #2107603)
+    - QCA: Update Bluetooth WCN785x firmware to 2.0.0-00515-2
+    - QCA: Add Bluetooth nvm files for WCN785x
+    - WHENCE: qca: add missing version information
+    - QCA: Update WCN785x btusb firmware to 2.0.0-00790-3
+  * Left/right audio channels swapped on platforms equips TI TAS2781 Class-D Amplifier (LP: #2109472)
+    - ASoC: tas2781: Change regbin firmwares for single device
+  * [SRU][O/N] Support Wi-fi and Bluetooth for Nvidia DGX Spark Platform (LP: #2109796)
+    - mediatek MT7920: update bluetooth firmware to 20250210151502
+    - mediatek MT7925: update bluetooth firmware to 20250305133215
+    - linux-firmware: update firmware for MT7925 WiFi device
+  * Update GuC firmware to v70.44.1 (LP: #2111517)
+    - xe: Update GUC to v70.44.1 for BMG and LNL
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 30 May 2025 11:10:25 +0200
+
 linux-firmware (20240318.git3b128b60-0ubuntu2.12) noble; urgency=medium
 
   * Add support for Realtek 8852BE-VT[10ec:b520] (LP: #2103768)
