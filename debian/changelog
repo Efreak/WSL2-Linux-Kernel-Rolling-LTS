@@ -1,3 +1,38 @@
+linux-firmware (20240318.git3b128b60-0ubuntu2.14) noble; urgency=medium
+
+  * Miscellaneous Ubuntu changes
+    - [Workflow] Switch to pull_request and clean up
+  * [AMDGPU] No display during boot on AMDGPU system with Thunderbolt-connected monitor (LP: #2112518)
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: update dcn 3.5 firmware to 0.1.0.0
+    - amdgpu: update dcn 3.5 and dcn 3.5.1 firmware to 9.0.27.0
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+  * glxgears -fullscreen has noises on the gear edges on AMD Hawk Point platforms with QHD panel (LP: #2114157)
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+    - amdgpu: update DMCUB to v0.0.222.0 for DCN314
+    - amdgpu: update DMCUB to v0.0.225.0 for Various AMDGPU Asics
+    - amdgpu: DMCUB updates for DCN314
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+    - amdgpu: DMCUB updates forvarious AMDGPU ASICs
+    - amdgpu: update DMCUB to v0.0.232.0 for DCN314 and DCN351
+    - amdgpu: DMCUB updates forvarious AMDGPU ASICs
+    - amdgpu: update DMCUB to v9.0.10.0 for DCN351
+    - amdgpu: update DMCUB to v9.0.10.0 for DCN314
+    - amdgpu: update dmcub 0.0.246.0 firmware
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+    - amdgpu: revert DMCUB 3.1.4 firmware
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: update dcn 3.1.4 firmware to 8.0.78.0
+    - amdgpu: DMCUB updates for various ASICs
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 16 Jun 2025 10:56:09 +0200
+
 linux-firmware (20240318.git3b128b60-0ubuntu2.13) noble; urgency=medium
 
   * [SRU] Fix hardware error 0x85 of WCN785x bluetooth (LP: #2107603)
