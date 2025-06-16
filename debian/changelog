@@ -1,3 +1,21 @@
+linux-firmware (20240913.gita34e7a5f-0ubuntu2.9) oracular; urgency=medium
+
+  * Miscellaneous Ubuntu changes
+    - [Workflow] Switch to pull_request and clean up
+  * glxgears -fullscreen has noises on the gear edges on AMD Hawk Point platforms with QHD panel (LP: #2114157)
+    - amdgpu: DMCUB updates forvarious AMDGPU ASICs
+    - amdgpu: update DMCUB to v9.0.10.0 for DCN351
+    - amdgpu: update DMCUB to v9.0.10.0 for DCN314
+    - amdgpu: update dmcub 0.0.246.0 firmware
+    - amdgpu: DMCUB updates for various AMDGPU ASICs
+    - amdgpu: revert DMCUB 3.1.4 firmware
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: update dcn 3.1.4 firmware to 8.0.78.0
+    - amdgpu: DMCUB updates for various ASICs
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 16 Jun 2025 10:52:41 +0200
+
 linux-firmware (20240913.gita34e7a5f-0ubuntu2.8) oracular; urgency=medium
 
   * [SRU] Fix hardware error 0x85 of WCN785x bluetooth (LP: #2107603)
