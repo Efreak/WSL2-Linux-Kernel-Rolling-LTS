@@ -20,6 +20,8 @@ esac
 
 . /usr/share/initramfs-tools/hook-functions
 
+test -d "${DESTDIR}"/lib/firmware || exit 0
+
 prev_md5=
 find "${DESTDIR}"/lib/firmware ! -empty -type f -exec md5sum -b {} + | sort | uniq -w32 -dD | \
 	while IFS= read -r line ; do
