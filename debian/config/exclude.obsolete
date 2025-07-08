@@ -157,3 +157,7 @@ iwlwifi-QuZ-a0-hr-b0-5?.ucode
 iwlwifi-QuZ-a0-jf-b0-5?.ucode
 iwlwifi-cc-a0-5?.ucode
 iwlwifi-ty-a0-gf-a0-5?.ucode
+
+# LP: #2112488
+# Remove AMD TEE firmware which is provided by amd64-microcode
+amdtee
