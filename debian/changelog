@@ -1,3 +1,12 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.38) jammy; urgency=medium
+
+  * Miscellaneous Ubuntu changes
+    - [Workflow] Switch to pull_request and clean up
+  * initramfs-tools/0.140ubuntu13.4 ADT test failure with linux/5.15.0-125.135 (LP: #2085503)
+    - [Packaging] Bail out of initramfs hook if target dir does not exist
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 15 Jul 2025 19:27:53 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.37) jammy; urgency=medium
 
   * Support wifi 6GHz for Philippines on Qualcomm WCN6856 (LP: #2102200)
