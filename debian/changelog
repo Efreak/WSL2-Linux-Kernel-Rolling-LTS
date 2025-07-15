@@ -1,3 +1,20 @@
+linux-firmware (20250317.git1d4c88ee-0ubuntu1.4) plucky; urgency=medium
+
+  * [SRU] Add rfkill feature on mt7925 (LP: #2114957)
+    - linux-firmware: update firmware for MT7925 WiFi device
+    - linux-firmware: update firmware for MT7925 WiFi device
+  * Ubuntu 24.04.2 Wrong network card detected and firmware missing (LP: #2102029)
+    - iwlwifi: add Bz-hr FW for core93-123 release
+  * amdtee firmwares provided by both amd64-microcode and linux-firmware  (LP: #2112488)
+    - [Packaging] Remove AMD TEE firmware
+  * Add new amdgpu firmware for GC 11.5.3 (LP: #2116157)
+    - amdgpu: Add GC 11.5.3
+    - amdgpu: Add SDMA 6.1.3
+    - amdgpu: Add PSP 14.0.5
+    - amdgpu: Add DCN 3.6
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 15 Jul 2025 18:53:10 +0200
+
 linux-firmware (20250317.git1d4c88ee-0ubuntu1.3) plucky; urgency=medium
 
   * Miscellaneous Ubuntu changes
