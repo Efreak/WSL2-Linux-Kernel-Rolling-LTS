@@ -1146,6 +1146,9 @@ Version: 89.7541f516.0
 File: iwlwifi-bz-b0-gf-a0-94.ucode
 Version: 91.62990553.0
 
+File: iwlwifi-bz-b0-gf-a0-96.ucode
+Version: 93.44729d4e.0
+
 File: iwlwifi-bz-b0-gf-a0.pnvm
 
 File: iwlwifi-gl-c0-fm-c0-83.ucode
@@ -1163,6 +1166,9 @@ Version: 89.67ce4588.0
 File: iwlwifi-gl-c0-fm-c0-94.ucode
 Version: 91.62990553.0
 
+File: iwlwifi-gl-c0-fm-c0-96.ucode
+Version: 93.44729d4e.0
+
 File: iwlwifi-gl-c0-fm-c0.pnvm
 
 File: iwlwifi-bz-b0-fm-c0-92.ucode
@@ -1170,6 +1176,9 @@ Version: 89.67ce4588.0
 
 File: iwlwifi-bz-b0-fm-c0-94.ucode
 Version: 91.62990553.0
+
+File: iwlwifi-bz-b0-fm-c0-96.ucode
+Version: 93.44729d4e.0
 
 File: iwlwifi-bz-b0-fm-c0.pnvm
 
@@ -2548,6 +2557,10 @@ File: amdgpu/aldebaran_ta.bin
 File: amdgpu/aldebaran_vcn.bin
 File: amdgpu/gc_9_4_3_mec.bin
 File: amdgpu/gc_9_4_3_rlc.bin
+File: amdgpu/gc_9_4_3_sjt_mec.bin
+File: amdgpu/gc_9_4_4_mec.bin
+File: amdgpu/gc_9_4_4_rlc.bin
+File: amdgpu/gc_9_4_4_sjt_mec.bin
 File: amdgpu/gc_10_3_6_ce.bin
 File: amdgpu/gc_10_3_6_me.bin
 File: amdgpu/gc_10_3_6_mec.bin
@@ -2673,6 +2686,8 @@ File: amdgpu/psp_13_0_10_sos.bin
 File: amdgpu/psp_13_0_10_ta.bin
 File: amdgpu/psp_13_0_11_ta.bin
 File: amdgpu/psp_13_0_11_toc.bin
+File: amdgpu/psp_13_0_14_sos.bin
+File: amdgpu/psp_13_0_14_ta.bin
 File: amdgpu/psp_14_0_0_ta.bin
 File: amdgpu/psp_14_0_0_toc.bin
 File: amdgpu/psp_14_0_1_ta.bin
@@ -2686,6 +2701,7 @@ File: amdgpu/psp_14_0_4_toc.bin
 File: amdgpu/psp_14_0_5_ta.bin
 File: amdgpu/psp_14_0_5_toc.bin
 File: amdgpu/sdma_4_4_2.bin
+File: amdgpu/sdma_4_4_5.bin
 File: amdgpu/sdma_5_2_6.bin
 File: amdgpu/sdma_5_2_7.bin
 File: amdgpu/sdma_6_0_0.bin
@@ -3259,6 +3275,16 @@ Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
 
 --------------------------------------------------------------------------
 
+Driver: rtl8192du - Realtek 802.11an WLAN driver for RTL8192DU
+
+Info: Extracted from Realtek driver version v4.0.10_25039.20171107.
+File: rtlwifi/rtl8192dufw.bin
+Version: 39.0
+
+Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
+
+--------------------------------------------------------------------------
+
 Driver: rtl8723e - Realtek 802.11n WLAN driver for RTL8723E
 
 Info: Taken from Realtek version rtl_92ce_92se_92de_8723ae_linux_mac80211_0007.0809.2012
@@ -3332,6 +3358,7 @@ Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
 Driver: rtw88 - Realtek 802.11ac WLAN driver for RTL8822BE and RTL8822CE
 
 Info: Sent to Larry Finger by Realtek engineer Yan-Hsuan Chuang <yhchuang@realtek.com>
+File: rtw88/rtw8821a_fw.bin
 File: rtw88/rtw8822b_fw.bin
 File: rtw88/rtw8822c_fw.bin
 File: rtw88/rtw8822c_wow_fw.bin
@@ -3340,6 +3367,7 @@ File: rtw88/rtw8723d_fw.bin
 File: rtw88/rtw8821c_fw.bin
 File: rtw88/rtw8703b_fw.bin
 File: rtw88/rtw8703b_wow_fw.bin
+File: rtw88/rtw8812a_fw.bin
 
 Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
 
@@ -3361,7 +3389,11 @@ File: rtw89/rtw8852b_fw.bin
 File: rtw89/rtw8852b_fw-1.bin
 File: rtw89/rtw8852bt_fw.bin
 File: rtw89/rtw8852c_fw.bin
+File: rtw89/rtw8852c_fw-1.bin
 File: rtw89/rtw8922a_fw.bin
+File: rtw89/rtw8922a_fw-1.bin
+File: rtw89/rtw8922a_fw-2.bin
+File: rtw89/rtw8922a_fw-3.bin
 
 Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
 
@@ -3518,6 +3550,12 @@ Version: 0.0.2
 
 File: rtl_nic/rtl8125b-2.fw
 Version: 0.0.2
+
+File: rtl_nic/rtl8125d-1.fw
+Version: 0.0.7
+
+File: rtl_nic/rtl8125d-2.fw
+Version: 0.0.4
 
 File: rtl_nic/rtl8126a-2.fw
 Version: 0.0.2
@@ -3799,16 +3837,8 @@ File: ath11k/QCN9074/hw1.0/m3.bin
 Version: WLAN.HK.2.7.0.1-01744-QCAHKSWPL_SILICONZ-1
 File: ath11k/QCN9074/hw1.0/Notice.txt
 File: ath11k/WCN6750/hw1.0/board-2.bin
-File: ath11k/WCN6750/hw1.0/wpss.b00
-File: ath11k/WCN6750/hw1.0/wpss.b01
-File: ath11k/WCN6750/hw1.0/wpss.b02
-File: ath11k/WCN6750/hw1.0/wpss.b03
-File: ath11k/WCN6750/hw1.0/wpss.b04
-File: ath11k/WCN6750/hw1.0/wpss.b05
-File: ath11k/WCN6750/hw1.0/wpss.b06
-File: ath11k/WCN6750/hw1.0/wpss.b07
-File: ath11k/WCN6750/hw1.0/wpss.b08
-File: ath11k/WCN6750/hw1.0/wpss.mdt
+File: ath11k/WCN6750/hw1.0/sc7280/wpss.mbn
+Link: ath11k/WCN6750/hw1.0/wpss.mdt -> sc7280/wpss.mbn
 Version: WLAN.MSL.1.0.1-01160-QCAMSLSWPLZ-1
 File: ath11k/WCN6750/hw1.0/Notice.txt
 File: ath11k/IPQ5018/hw1.0/board-2.bin
@@ -3839,8 +3869,20 @@ File: ath11k/QCA2066/hw2.1/amss.bin
 File: ath11k/QCA2066/hw2.1/m3.bin
 Version: WLAN.HSP.1.1-03926.13-QCAHSPSWPL_V2_SILICONZ_CE-2.52297.3
 File: ath11k/QCA2066/hw2.1/Notice.txt
+File: ath11k/QCA6698AQ/hw2.1/board-2.bin
+File: ath11k/QCA6698AQ/hw2.1/amss.bin
+File: ath11k/QCA6698AQ/hw2.1/m3.bin
+Version: WLAN.HSP.1.1-04604-QCAHSPSWPL_V1_V2_SILICONZ_IOE-1
+File: ath11k/QCA6698AQ/hw2.1/Notice.txt
 
 Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k for details
+
+File: ath11k/WCN6750/hw1.0/qcm6490/wpss.mbn
+Version: WLAN.MSL.2.0.c2-00204-QCAMSLSWPLZ-1
+Link: qcom/qcm6490/wpss.mbn -> ../../ath11k/WCN6750/hw1.0/qcm6490/wpss.mbn
+Link: qcom/qcs6490/wpss.mbn -> ../../ath11k/WCN6750/hw1.0/qcm6490/wpss.mbn
+
+Licence: Redistributable. See LICENSE.qcom and qcom/NOTICE.txt for details
 
 --------------------------------------------------------------------------
 
@@ -3851,6 +3893,10 @@ File: ath12k/WCN7850/hw2.0/amss.bin
 File: ath12k/WCN7850/hw2.0/m3.bin
 Version: WLAN.HMT.1.0.c5-00481-QCAHMTSWPL_V1.0_V2.0_SILICONZ-3
 File: ath12k/WCN7850/hw2.0/Notice.txt
+File: ath12k/QCN9274/hw2.0/board-2.bin
+File: ath12k/QCN9274/hw2.0/firmware-2.bin
+Version: WLAN.WBE.1.4.1-00199-QCAHKSWPL_SILICONZ-1
+File: ath12k/QCN9274/hw2.0/Notice.txt
 
 Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k for details
 
@@ -4213,26 +4259,28 @@ Link: rtl_bt/rtl8821a_config.bin -> rtl8821c_config.bin
 File: rtl_bt/rtl8822b_fw.bin
 File: rtl_bt/rtl8822b_config.bin
 File: rtl_bt/rtl8723d_fw.bin
-File: rtl_bt/rtl8723d_config.bin
+Link: rtl_bt/rtl8723d_config.bin -> rtl8821c_config.bin
 File: rtl_bt/rtl8821c_fw.bin
 File: rtl_bt/rtl8821c_config.bin
 File: rtl_bt/rtl8821cs_fw.bin
-File: rtl_bt/rtl8821cs_config.bin
+Link: rtl_bt/rtl8821cs_config.bin -> rtl8761b_config.bin
 File: rtl_bt/rtl8822cu_fw.bin
-File: rtl_bt/rtl8822cu_config.bin
+Link: rtl_bt/rtl8822cu_config.bin -> rtl8761bu_config.bin
 File: rtl_bt/rtl8822cs_fw.bin
 File: rtl_bt/rtl8822cs_config.bin
 File: rtl_bt/rtl8852au_fw.bin
-File: rtl_bt/rtl8852au_config.bin
+Link: rtl_bt/rtl8852au_config.bin -> rtl8761bu_config.bin
 File: rtl_bt/rtl8852bu_fw.bin
-File: rtl_bt/rtl8852bu_config.bin
+Link: rtl_bt/rtl8852bu_config.bin -> rtl8761bu_config.bin
 File: rtl_bt/rtl8852cu_fw.bin
 File: rtl_bt/rtl8852cu_fw_v2.bin
-File: rtl_bt/rtl8852cu_config.bin
+Link: rtl_bt/rtl8852cu_config.bin -> rtl8761bu_config.bin
 File: rtl_bt/rtl8851bu_fw.bin
-File: rtl_bt/rtl8851bu_config.bin
+Link: rtl_bt/rtl8851bu_config.bin -> rtl8761bu_config.bin
 File: rtl_bt/rtl8852btu_fw.bin
-File: rtl_bt/rtl8852btu_config.bin
+Link: rtl_bt/rtl8852btu_config.bin -> rtl8761bu_config.bin
+File: rtl_bt/rtl8922au_fw.bin
+File: rtl_bt/rtl8922au_config.bin
 
 Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
 
@@ -4240,10 +4288,6 @@ Found in vendor driver, linux_bt_usb_2.11.20140423_8723be.rar
 From https://github.com/troy-tan/driver_store
 Files rtl_bt/rtl8822b_* came directly from Realtek. These files are
 updated on April 14, 2017.
-
-Found in vendor driver, 20200806_LINUX_BT_DRIVER_RTL8761B_COEX_v0202.zip
-File rtl_bt/rtl8761b_config.bin
-File rtl_bt/rtl8761bu_config.bin
 
 --------------------------------------------------------------------------
 
@@ -5193,6 +5237,9 @@ Version: DMC API/APB ver 2 release 6 for Battlemage
 File: i915/xe2lpd_dmc.bin
 Version: DMC API/APB ver 2 release 18 for Xe2LPD
 
+File: i915/xe3lpd_dmc.bin
+Version: DMC API/APB ver 2 release 20 for Xe3LPD
+
 License: Redistributable. See LICENSE.i915 for details
 --------------------------------------------------------------------------
 
@@ -5676,14 +5723,15 @@ Licence: Redistributable. See LICENCE.nvidia for details
 
 --------------------------------------------------------------------------
 
-Driver: wilc1000 - Atmel 802.11n WLAN driver for WILC1000
+Driver: wilc1000 - Atmel 802.11n WLAN driver for WILC1000 & WILC3000
 
 File: atmel/wilc1000_fw.bin
 File: atmel/wilc1000_ap_fw.bin
 File: atmel/wilc1000_p2p_fw.bin
 File: atmel/wilc1000_wifi_firmware.bin
 File: atmel/wilc1000_wifi_firmware-1.bin
-Version: 16.0
+File: atmel/wilc3000_wifi_firmware-1.bin
+Version: 16.1.2
 
 License: Redistributable. See LICENSE.atmel for details
 
@@ -5998,18 +6046,59 @@ Licence: Redistributable. See LICENCE.mediatek for details.
 
 --------------------------------------------------------------------------
 
-Driver: mt7996e - MediaTek Wireless MACs for MT7996
+Driver: mt7996e - MediaTek Wireless MACs for MT7996/MT7992
 
 File: mediatek/mt7996/mt7996_wm.bin
-Version: 20240104161608
+Version: 20240809121753
+File: mediatek/mt7996/mt7996_wm_233.bin
+Version: 20240809122249
 File: mediatek/mt7996/mt7996_wa.bin
-Version: 20240104161505
+Version: 20240809121718
+File: mediatek/mt7996/mt7996_wa_233.bin
+Version: 20240809122214
 File: mediatek/mt7996/mt7996_rom_patch.bin
-Version: 20240104161614a
+Version: 20240809121758a
+File: mediatek/mt7996/mt7996_rom_patch_233.bin
+Version: 20240809122254a
 File: mediatek/mt7996/mt7996_dsp.bin
-Version: 20231113135337
+Version: 20240809121650
 File: mediatek/mt7996/mt7996_eeprom.bin
 Version: 20230518
+File: mediatek/mt7996/mt7996_eeprom_2i5i6i.bin
+Version: 20230529
+File: mediatek/mt7996/mt7996_eeprom_233.bin
+Version: 20240710
+File: mediatek/mt7996/mt7996_eeprom_233_2i5i6i.bin
+Version: 20231129
+
+File: mediatek/mt7996/mt7992_wm.bin
+Version: 20240809131242
+File: mediatek/mt7996/mt7992_wm_23.bin
+Version: 20240809124856
+File: mediatek/mt7996/mt7992_wa.bin
+Version: 20240809131202
+File: mediatek/mt7996/mt7992_wa_23.bin
+Version: 20240809124757
+File: mediatek/mt7996/mt7992_rom_patch.bin
+Version: 20240809131205a
+File: mediatek/mt7996/mt7992_rom_patch_23.bin
+Version: 20240809124802a
+File: mediatek/mt7996/mt7992_dsp.bin
+Version: 20240809131139
+File: mediatek/mt7996/mt7992_dsp_23.bin
+Version: 20240809124734
+File: mediatek/mt7996/mt7992_eeprom.bin
+Version: 20230928
+File: mediatek/mt7996/mt7992_eeprom_2i5i.bin
+Version: 20231018
+File: mediatek/mt7996/mt7992_eeprom_2i5e.bin
+Version: 20230912
+File: mediatek/mt7996/mt7992_eeprom_23.bin
+Version: 20231006
+File: mediatek/mt7996/mt7992_eeprom_23_2i5i.bin
+Version: 20230811
+
+Licence: Redistributable. See LICENCE.mediatek for details.
 
 --------------------------------------------------------------------------
 Driver: nfp - Netronome Flow Processor
