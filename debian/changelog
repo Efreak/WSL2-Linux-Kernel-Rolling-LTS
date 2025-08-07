@@ -1,3 +1,11 @@
+linux-firmware (20250317.git1d4c88ee-0ubuntu1.5) plucky; urgency=medium
+
+  * [SRU] Add rfkill feature on mt7925 (LP: #2114957)
+    - Revert "linux-firmware: update firmware for MT7925 WiFi device"
+    - Revert "linux-firmware: update firmware for MT7925 WiFi device"
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 07 Aug 2025 09:04:09 +0200
+
 linux-firmware (20250317.git1d4c88ee-0ubuntu1.4) plucky; urgency=medium
 
   * [SRU] Add rfkill feature on mt7925 (LP: #2114957)
