@@ -1,3 +1,63 @@
+linux-firmware (20240318.git3b128b60-0ubuntu2.16) noble; urgency=medium
+
+  * Support WiFi 6GHz for Philippines on Intel iwlwifi chips (LP: #2110106)
+    - iwlwifi: update cc/Qu/QuZ firmwares for core87-44 release
+    - iwlwifi: update cc/Qu/QuZ firmwares for core88-87 release
+    - iwlwifi: update cc/Qu/QuZ firmwares for core89-58 release
+    - iwlwifi: update cc/Qu/QuZ firmwares for core91-69 release
+    - iwlwifi: update ty/So/Ma firmwares for core91-69 release
+    - iwlwifi: update cc/Qu/QuZ firmwares for core93-82 release
+    - iwlwifi: update ty/So/Ma firmwares for core93-123 release
+  * Update GC 11.5.1 microcode (LP: #2117463)
+    - amdgpu: update gc 11.5.1 firmware
+    - amdgpu: update gc 11.5.1 firmware
+    - amdgpu: update gc 11.5.1 firmware
+    - amdgpu: Update GC 11.5.1 microcode
+  * Navi44 fails to load amdgpu (LP: #2119210)
+    - amdgpu: update gc 12.0.0 firmware
+    - amdgpu: update gc 12.0.0 firmware
+    - amdgpu: update gc 12.0.0 firmware
+    - amdgpu: update gc 12.0.0 firmware
+    - amdgpu: update gc 12.0.0 firmware
+    - amdgpu: update psp 14.0.2 firmware
+    - amdgpu: update psp 14.0.2 firmware
+    - amdgpu: update psp 14.0.2 firmware
+    - amdgpu: update psp 14.0.2 firmware
+    - amdgpu: update psp 14.0.2 firmware
+    - amdgpu: update smu 14.0.2 firmware
+    - amdgpu: update smu 14.0.2 firmware
+    - amdgpu: update smu 14.0.2 firmware
+    - amdgpu: update smu 14.0.2 firmware
+    - amdgpu: update smu 14.0.2 firmware
+    - amdgpu: update sdma 7.0.0 firmware
+  * Bluetooth firmware is missing for Intel AX203 card (LP: #2118886)
+    - linux-firmware: Update firmware file for Intel BlazarU core
+    - linux-firmware: Update firmware file for Intel BlazarU core
+    - linux-firmware: Update firmware file for Intel BlazarU core
+  * [SRU] AMD Image Signal Processing (ISP) firmware update (LP: #2119501)
+    - amdgpu: Update ISP FW for isp v4.1.1
+  * Update GC 11.5.0 microcode (LP: #2119627)
+    - amdgpu: update VCN 4.0.5 firmware
+    - amdgpu: update VCN 4.0.5 firmware
+    - amdgpu: update VCN 4.0.5 firmware
+    - amdgpu: update vcn 4.0.5 firmware
+    - amdgpu: update vcn 4.0.5 firmware
+    - amdgpu: update vcn 4.0.5 firmware
+    - amdgpu: update vcn 4.0.5 firmware
+    - amdgpu: update vcn 4.0.5 firmware
+    - amdgpu: Update GCN 4.0.5 microcode
+    - amdgpu: update SDMA 6.1.0 firmware
+    - amdgpu: Update SDMA 6.1.0 microcode
+    - amdgpu: update GC 11.5.0 firmware
+    - amdgpu: update GC 11.5.0 firmware
+    - amdgpu: update GC 11.5.0 firmware
+    - amdgpu: update gc 11.5.0 firmware
+    - amdgpu: update gc 11.5.0 firmware
+    - amdgpu: update gc 11.5.0 firmware
+    - amdgpu: Update GC 11.5.0 microcode
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 22 Aug 2025 17:25:48 +0200
+
 linux-firmware (20240318.git3b128b60-0ubuntu2.15) noble; urgency=medium
 
   * Qualcomm AI100 dNPU support (LP: #2115299)
