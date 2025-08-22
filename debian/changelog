@@ -1,3 +1,30 @@
+linux-firmware (20250317.git1d4c88ee-0ubuntu1.6) plucky; urgency=medium
+
+  * Update GC 11.5.1 microcode (LP: #2117463)
+    - amdgpu: update gc 11.5.1 firmware
+    - amdgpu: Update GC 11.5.1 microcode
+  * Navi44 fails to load amdgpu (LP: #2119210)
+    - amdgpu: update gc 12.0.0 firmware
+    - amdgpu: update gc 12.0.0 firmware
+    - amdgpu: update psp 14.0.2 firmware
+    - amdgpu: update psp 14.0.2 firmware
+    - amdgpu: update smu 14.0.2 firmware
+    - amdgpu: update smu 14.0.2 firmware
+    - amdgpu: update sdma 7.0.0 firmware
+  * Update GC 11.5.0 microcode (LP: #2119627)
+    - amdgpu: update vcn 4.0.5 firmware
+    - amdgpu: update vcn 4.0.5 firmware
+    - amdgpu: Update GCN 4.0.5 microcode
+    - amdgpu: Update SDMA 6.1.0 microcode
+    - amdgpu: Update GC 11.5.0 microcode
+  * Missing qcom venus firmware (LP: #2115199)
+    - qcom: sc8280xp: FW blob updates for X13s
+  * Fix low volume issue on left speaker on Dell Oasis series (LP: #2119494)
+    - cirrus: cs35l41: Add Firmware for various HP Laptops using CS35L41 HDA
+    - cirrus: cs35l41: Update Firmware for Dell Oasis
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 22 Aug 2025 10:14:00 +0200
+
 linux-firmware (20250317.git1d4c88ee-0ubuntu1.5) plucky; urgency=medium
 
   * [SRU] Add rfkill feature on mt7925 (LP: #2114957)
