@@ -1,3 +1,27 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.39) jammy; urgency=medium
+
+  * Support WiFi 6GHz for Philippines on Intel iwlwifi chips (LP: #2110106)
+    - iwlwifi: update cc/Qu/QuZ firmwares for core81-65 release
+    - iwlwifi: update cc/Qu/QuZ firmwares for core83-55 release
+    - iwlwifi: update cc/Qu/QuZ firmwares for core87-44 release
+    - iwlwifi: update cc/Qu/QuZ firmwares for core88-87 release
+    - iwlwifi: update cc/Qu/QuZ firmwares for core89-58 release
+    - iwlwifi: update cc/Qu/QuZ firmwares for core91-69 release
+    - iwlwifi: add ty/So/Ma firmwares for core87-44 release
+    - iwlwifi: add ty/So/Ma firmwares for core88-87 release
+    - iwlwifi: update ty/So/Ma firmwares for core91-69 release
+    - iwlwifi: update cc/Qu/QuZ firmwares for core93-82 release
+    - iwlwifi: update ty/So/Ma firmwares for core93-123 release
+    - iwlwifi: add Bz FW for core89-58 release
+    - iwlwifi: add gl FW for core87-44 release
+    - iwlwifi: add gl FW for core89-58 release
+    - iwlwifi: add gl/Bz FW for core91-69 release
+    - iwlwifi: add Bz-gf FW for core91-69 release
+    - iwlwifi: add Bz-gf FW for core89-91 release
+    - iwlwifi: add Bz/gl FW for core93-123 release
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 22 Aug 2025 17:29:39 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.38) jammy; urgency=medium
 
   * Miscellaneous Ubuntu changes
