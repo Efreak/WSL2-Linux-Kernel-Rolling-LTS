@@ -1,3 +1,21 @@
+linux-firmware (20250317.git1d4c88ee-0ubuntu1.7) plucky; urgency=medium
+
+  * AMD Krackan point system hang at black screen while booting up (LP: #2121207)
+    - amdgpu: update gc 11.5.2 firmware
+    - amdgpu: update gc 11.5.2 firmware
+    - amdgpu: update GC 11.5.2 firmware
+  * Enable  Wi-Fi 7 MLO on MTK MT7925 (2.4/5 GHz) (LP: #2121342)
+    - mediatek MT7925: update bluetooth firmware to 20250425073330
+    - linux-firmware: update firmware for MT7925 WiFi device
+    - linux-firmware: update firmware for MT7925 WiFi device
+    - mediatek MT7925: update bluetooth firmware to 20250526153203
+    - mediatek MT7925: update bluetooth firmware to 20250721233113
+    - linux-firmware: update firmware for MT7925 WiFi device
+  * Fix incorrect volume issue on left/right channels on Dell Renegade platform (LP: #2121645)
+    - cirrus: cs35l56: Add firmware for Cirrus CS35L56 for various Dell laptops
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Fri, 12 Sep 2025 16:47:44 +0200
+
 linux-firmware (20250317.git1d4c88ee-0ubuntu1.6) plucky; urgency=medium
 
   * Update GC 11.5.1 microcode (LP: #2117463)
