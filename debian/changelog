@@ -1,3 +1,40 @@
+linux-firmware (20240318.git3b128b60-0ubuntu2.18) noble; urgency=medium
+
+  * AMD Krackan point system hang at black screen while booting up (LP: #2121207)
+    - amdgpu: update GC 11.5.2 firmware
+    - amdgpu: update gc 11.5.2 firmware
+    - amdgpu: update gc 11.5.2 firmware
+    - amdgpu: update gc 11.5.2 firmware
+    - amdgpu: update gc 11.5.2 firmware
+    - amdgpu: update gc 11.5.2 firmware
+  * Enable  Wi-Fi 7 MLO on MTK MT7925 (2.4/5 GHz) (LP: #2121342)
+    - mediatek MT7925: update bluetooth firmware to 20250425073330
+    - mediatek MT7925: update bluetooth firmware to 20250526153203
+    - mediatek MT7925: update bluetooth firmware to 20250721233113
+    - linux-firmware: update firmware for MT7925 WiFi device
+  * [SRU] Add GuC/HuC firmware support for Panther lake (LP: #2116108)
+    - xe: First GuC release for Pantherlake
+    - xe: First HuC release for Pantherlake
+  * Fix low volume issue on left speaker on Dell Oasis series (LP: #2119494)
+    - linux-firmware: Add tuning parameter configs for CS35L41 Firmware
+    - cirrus: cs35l41: Add Firmware for various HP Laptops using CS35L41 HDA
+    - cirrus: cs35l41: Update Firmware for Dell Oasis
+  * Fix incorrect volume issue on left/right channels on Dell Renegade platform (LP: #2121645)
+    - SAUCE: Revert "UBUNTU: SAUCE: cirrus: cs35l56: Add firmware for Cirrus CS35L56 for various Dell laptops"
+    - cirrus: cs35l56: Add firmware for Cirrus CS35L56 for various Dell laptops
+    - cirrus: cs35l56: Update firmware for Cirrus Amps for some Dell laptops
+    - cirrus: cs35l56: Update firmware for Cirrus Amps for some Dell laptops
+    - cirrus: cs35l56: Add firmware for Cirrus CS35L56 for various Dell laptops
+  * [SRU] multiple functions in GUI unusable, stall with AMD Krackan 2 (LP: #2123814)
+    - amdgpu: update dmcub fw for various DCN version
+    - amdgpu: update dmcub fw for dcn314
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 16 Sep 2025 17:31:04 +0200
+
 linux-firmware (20240318.git3b128b60-0ubuntu2.17) noble; urgency=medium
 
   * [SRU] AMD Image Signal Processing (ISP) firmware update (LP: #2119501)
