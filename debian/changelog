@@ -1,3 +1,15 @@
+linux-firmware (20250317.git1d4c88ee-0ubuntu1.8) plucky; urgency=medium
+
+  * [SRU] multiple functions in GUI unusable, stall with AMD Krackan 2 (LP: #2123814)
+    - amdgpu: update dmcub fw for various DCN version
+    - amdgpu: update dmcub fw for dcn314
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Tue, 16 Sep 2025 17:21:53 +0200
+
 linux-firmware (20250317.git1d4c88ee-0ubuntu1.7) plucky; urgency=medium
 
   * AMD Krackan point system hang at black screen while booting up (LP: #2121207)
