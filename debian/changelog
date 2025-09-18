@@ -1,3 +1,10 @@
+linux-firmware (20250317.git1d4c88ee-0ubuntu1.9) plucky; urgency=medium
+
+  * [SRU] Add support of cs42l43 and cs35l56 on ThinkPad P1 and P16 (LP: #2122379)
+    - cirrus: cs35l56: Add firmware for Cirrus Amps for some Lenovo laptops
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 18 Sep 2025 15:33:24 +0200
+
 linux-firmware (20250317.git1d4c88ee-0ubuntu1.8) plucky; urgency=medium
 
   * [SRU] multiple functions in GUI unusable, stall with AMD Krackan 2 (LP: #2123814)
