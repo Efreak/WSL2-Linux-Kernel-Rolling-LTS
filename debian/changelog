@@ -1,3 +1,10 @@
+linux-firmware (20240318.git3b128b60-0ubuntu2.19) noble; urgency=medium
+
+  * [SRU] Add support of cs42l43 and cs35l56 on ThinkPad P1 and P16 (LP: #2122379)
+    - cirrus: cs35l56: Add firmware for Cirrus Amps for some Lenovo laptops
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 18 Sep 2025 15:29:43 +0200
+
 linux-firmware (20240318.git3b128b60-0ubuntu2.18) noble; urgency=medium
 
   * AMD Krackan point system hang at black screen while booting up (LP: #2121207)
