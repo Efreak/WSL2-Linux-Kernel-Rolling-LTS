@@ -1,3 +1,13 @@
+linux-firmware (20220329.git681281e4-0ubuntu3.40) jammy; urgency=medium
+
+  * Fix low volume issue on left speaker on Dell Oasis series (LP: #2119494)
+    - linux-firmware: Add firmware for Cirrus CS35L41 on HP Consumer Laptops
+    - linux-firmware: Add tuning parameter configs for CS35L41 Firmware
+    - cirrus: cs35l41: Add Firmware for various HP Laptops using CS35L41 HDA
+    - cirrus: cs35l41: Update Firmware for Dell Oasis
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Thu, 18 Sep 2025 09:56:34 +0200
+
 linux-firmware (20220329.git681281e4-0ubuntu3.39) jammy; urgency=medium
 
   * Support WiFi 6GHz for Philippines on Intel iwlwifi chips (LP: #2110106)
