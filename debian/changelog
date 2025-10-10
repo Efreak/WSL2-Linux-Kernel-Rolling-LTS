@@ -1,3 +1,10 @@
+linux-firmware (20250901.git993ff19b-0ubuntu1.1) questing; urgency=medium
+
+  * [SRU] Graphics issues at 4K video playback on AMD Krackan Point 2 (LP: #2123814)
+    - amdgpu: DMCUB updates for various ASICs
+
+ -- Timo Aaltonen <tjaalton@debian.org>  Fri, 10 Oct 2025 18:21:22 +0300
+
 linux-firmware (20250901.git993ff19b-0ubuntu1.0) questing; urgency=medium
 
   * Initial dummy SRU release.
