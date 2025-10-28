@@ -8519,7 +8519,12 @@ Driver: ish - Intel Integrated Sensor Hub
 File: intel/ish/ish_lnlm.bin
 Version: 5.8.0.7716
 
-License: Redistributable. See LICENCE.ish for details
+License: Redistributable. See LICENSE.intel for details
+
+File: dell/ish/ish_lnlm_39ceeaf8_58.7727.0.bin
+Link: intel/ish/ish_lnlm_39ceeaf8.bin -> ../../dell/ish/ish_lnlm_39ceeaf8_58.7727.0.bin
+
+License: Redistributable. See LICENSE.dell for details
 
 --------------------------------------------------------------------------
 
