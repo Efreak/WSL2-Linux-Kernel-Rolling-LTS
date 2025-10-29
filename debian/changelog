@@ -1,3 +1,79 @@
+linux-firmware (20250317.git1d4c88ee-0ubuntu1.10) plucky; urgency=medium
+
+  * [SRU] eDP showing garbage on GPT1 platforms (LP: #2129011)
+    - amdgpu: update psp 14.0.0 firmware
+    - amdgpu: update PSP 14.0.0 firmware
+    - amdgpu: update PSP 14.0.0 firmware
+  * [SRU] Update GC 11.5.1 firmware to enable MES WA on Strix Halo  (LP: #2129150)
+    - amdgpu: update gc 11.5.1 firmware
+    - amdgpu: update GC 11.5.1 firmware
+    - amdgpu: update GC 11.5.1 firmware
+  * [SRU] Fix eDP showing garbage on GPT2 platforms (LP: #2129172)
+    - amdgpu: update psp 14.0.4 firmware
+    - amdgpu: update psp 14.0.4 firmware
+    - amdgpu: update PSP 14.0.4 firmware
+    - amdgpu: update PSP 14.0.4 firmware
+  * Fix power state transition on navi4x (LP: #2122659)
+    - amdgpu: update gc 12.0.1 firmware
+    - amdgpu: update gc 12.0.1 firmware
+    - amdgpu: update GC 12.0.1 firmware
+    - amdgpu: update sdma 7.0.1 firmware
+    - amdgpu: update SDMA 7.0.1 firmware
+    - amdgpu: update psp 14.0.3 firmware
+    - amdgpu: update psp 14.0.3 firmware
+    - amdgpu: update PSP 14.0.3 firmware
+    - amdgpu: update smu 14.0.3 firmware
+    - amdgpu: update smu 14.0.3 firmware
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: update dcn 4.01 firmware to 0.1.3.0
+    - amdgpu: update dcn 4.01 frmware to 0.1.6.0
+    - amdgpu: update dcn 4.01 firmware to 0.1.8.0
+    - amdgpu: updates for dcn 3.20 and dcn 4.01 firmware to 0.1.10.0
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: Update DMCUB fw for DCN401 & DCN315
+    - amdgpu: update dmcub fw for dcn32 and dcn401
+    - amdgpu: update dmcub fw for dcn401
+    - amdgpu: DMCUB updates for DCN401
+    - amdgpu: update dmcub fw for various DCN version
+    - amdgpu: DMCUB updates for various ASICs
+    - amdgpu: DMCUB updates for various ASICs
+  * WCN7851: Wifi 6E support in Azerbaijan/Serbia (LP: #2127965)
+    - ath12k: WCN7850 hw2.0: update board-2.bin
+  * Missing vendor/product/sku specific ISH firmware for Dell laptops (LP: #2094768)
+    - intel: ish: Update license file for ISH
+    - linux-firmware: Add Dell ISH firmware for Intel Lunar Lake systems
+  * [SRU] Fix amdgpu loading errors on Navi3x systems (LP: #2125139)
+    - amdgpu: update vcn 4.0.0 firmware
+    - amdgpu: update vcn 4.0.0 firmware
+    - amdgpu: update VCN 4.0.0 firmware
+    - amdgpu: update VCN 4.0.0 firmware
+    - amdgpu: update smu 13.0.0 firmware
+    - amdgpu: update SMU 13.0.0 firmware
+    - amdgpu: update SDMA 6.0.0 firmware
+    - amdgpu: update SDMA 6.0.0 firmware
+    - amdgpu: update psp 13.0.0 firmware
+    - amdgpu: update psp 13.0.0 firmware
+    - amdgpu: update PSP 13.0.0 firmware
+    - amdgpu: update gc 11.0.0 firmware
+    - amdgpu: update gc 11.0.0 firmware
+    - amdgpu: update GC 11.0.0 firmware
+    - amdgpu: update GC 11.0.0 firmware
+    - amdgpu: updates for dcn 3.20 and dcn 4.01 firmware to 0.1.10.0
+    - amdgpu: update dmcub fw for dcn32 and dcn401
+    - amdgpu: add gc 11.0.0 kicker firmware
+    - amdgpu: add psp 13.0.0 kicker firmware
+    - amdgpu: update PSP 13.0.0 kicker firmware
+    - amdgpu: update PSP 13.0.0 kicker firmware
+    - amdgpu: add smu 13.0.0 kicker firmware
+    - amdgpu: update SMU 13.0.0 kicker firmware
+  * To support MT7922 BT and WiFi (LP: #2127958)
+    - linux-firmware: update firmware for MT7922 WiFi device
+    - mediatek MT7922: update bluetooth firmware to 20250523103438
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 29 Oct 2025 12:11:28 +0100
+
 linux-firmware (20250317.git1d4c88ee-0ubuntu1.9) plucky; urgency=medium
 
   * [SRU] Add support of cs42l43 and cs35l56 on ThinkPad P1 and P16 (LP: #2122379)
