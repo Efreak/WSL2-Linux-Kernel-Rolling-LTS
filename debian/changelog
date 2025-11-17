@@ -1,4 +1,4 @@
-linux-firmware (20250901.git993ff19b-0ubuntu1.3) questing; urgency=medium
+linux-firmware (20250901.git993ff19b-0ubuntu1.4) questing; urgency=medium
 
   * [SRU] eDP showing garbage on GPT1 platforms (LP: #2129011)
     - amdgpu: update PSP 14.0.0 firmware
@@ -6,8 +6,6 @@ linux-firmware (20250901.git993ff19b-0ubuntu1.3) questing; urgency=medium
     - amdgpu: update GC 11.5.1 firmware
   * [SRU] Fix eDP showing garbage on GPT2 platforms (LP: #2129172)
     - amdgpu: update PSP 14.0.4 firmware
-  * WCN7851: Wifi 6E support in Azerbaijan/Serbia (LP: #2127965)
-    - ath12k: WCN7850 hw2.0: update board-2.bin
   * [SRU] Fix amdgpu loading errors on Navi3x systems (LP: #2125139)
     - amdgpu: update VCN 4.0.0 firmware
     - amdgpu: update SMU 13.0.0 firmware
@@ -19,7 +17,7 @@ linux-firmware (20250901.git993ff19b-0ubuntu1.3) questing; urgency=medium
   * Missing vendor/product/sku specific ISH firmware for Dell laptops (LP: #2094768)
     - linux-firmware: Add Dell ISH firmware for Intel Lunar Lake systems
 
- -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 29 Oct 2025 11:56:45 +0100
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 17 Nov 2025 11:46:42 +0100
 
 linux-firmware (20250901.git993ff19b-0ubuntu1.2) questing; urgency=medium
 
