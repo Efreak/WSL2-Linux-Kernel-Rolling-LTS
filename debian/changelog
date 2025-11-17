@@ -1,4 +1,4 @@
-linux-firmware (20250317.git1d4c88ee-0ubuntu1.10) plucky; urgency=medium
+linux-firmware (20250317.git1d4c88ee-0ubuntu1.11) plucky; urgency=medium
 
   * [SRU] eDP showing garbage on GPT1 platforms (LP: #2129011)
     - amdgpu: update psp 14.0.0 firmware
@@ -39,8 +39,6 @@ linux-firmware (20250317.git1d4c88ee-0ubuntu1.10) plucky; urgency=medium
     - amdgpu: update dmcub fw for various DCN version
     - amdgpu: DMCUB updates for various ASICs
     - amdgpu: DMCUB updates for various ASICs
-  * WCN7851: Wifi 6E support in Azerbaijan/Serbia (LP: #2127965)
-    - ath12k: WCN7850 hw2.0: update board-2.bin
   * Missing vendor/product/sku specific ISH firmware for Dell laptops (LP: #2094768)
     - intel: ish: Update license file for ISH
     - linux-firmware: Add Dell ISH firmware for Intel Lunar Lake systems
@@ -72,7 +70,7 @@ linux-firmware (20250317.git1d4c88ee-0ubuntu1.10) plucky; urgency=medium
     - linux-firmware: update firmware for MT7922 WiFi device
     - mediatek MT7922: update bluetooth firmware to 20250523103438
 
- -- Juerg Haefliger <juerg.haefliger@canonical.com>  Wed, 29 Oct 2025 12:11:28 +0100
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 17 Nov 2025 11:53:35 +0100
 
 linux-firmware (20250317.git1d4c88ee-0ubuntu1.9) plucky; urgency=medium
 
