@@ -22,6 +22,7 @@ jobs:
       ARM64_ADDON_SHA: ${{ steps.gen-sha-256.outputs.ARM64_ADDON_SHA }}
       ARM64_RT_IMAGE_SHA: ${{ steps.gen-sha-256.outputs.ARM64_RT_IMAGE_SHA }}
       ARM64_RT_ADDON_SHA: ${{ steps.gen-sha-256.outputs.ARM64_RT_ADDON_SHA }}
+      LINUX_BUNDLE_SHA: ${{ steps.gen-sha-256-bundle.outputs.LINUX_BUNDLE_SHA }}
     strategy:
       matrix:
         include:
@@ -49,6 +50,24 @@ jobs:
       - name: Download WSL2 LTS Kernel
         run: |
           git clone https://github.com/Nevuly/WSL2-Linux-Kernel-Rolling-LTS.git --depth 1 -b ${{ github.ref_name }} linux
+      
+      - name: Create Bundle
+        run: |
+          git bundle create linux.git --all --git-dir=linux/.git
+          
+      - name: Generate SHA-256 Checksum for bundle
+        id: gen-sha-256-bundle
+        run: |
+          read -r bundleSHA rest <<< "$(sha256sum ${{ matrix.image-name }})"
+          echo "LINUX_BUNDLE_SHA=$bundleSHA" >> $GITHUB_OUTPUT
+
+      - name: Upload Kernel Bundle
+        uses: actions/upload-artifact@main
+        with:
+          name: linux.bundle
+          path: |
+            linux.git
+            linux.git.sha256
 
       - name: Build WSL2 LTS Kernel
         run: |
@@ -234,6 +253,7 @@ jobs:
       ARM64_ADDON_SHA: ${{ needs.build.outputs.ARM64_ADDON_SHA }}
       ARM64_RT_IMAGE_SHA: ${{ needs.build.outputs.ARM64_RT_IMAGE_SHA }}
       ARM64_RT_ADDON_SHA: ${{ needs.build.outputs.ARM64_RT_ADDON_SHA }}
+      LINUX_BUNDLE_SHA: ${{ needs.build.outputs.LINUX_BUNDLE_SHA }}
 
     steps:
       - uses: actions/checkout@main
@@ -263,6 +283,7 @@ jobs:
             | Image-arm64-addon.vhdx | ${{ env.ARM64_ADDON_SHA }} |
             | Image-arm64-rt | ${{ env.ARM64_RT_IMAGE_SHA }} |
             | Image-arm64-rt-addon.vhdx | ${{ env.ARM64_RT_ADDON_SHA }} |
+            | linux.bundle | ${{ env.LINUX_BUNDLE_SHA }}
 
             ### **How to install this kernel or kernel addon package in WSL2?**
              - Please see this [wiki](https://github.com/Nevuly/WSL2-Linux-Kernel-Rolling-LTS/wiki/Install-Instructions).
