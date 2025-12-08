@@ -1,3 +1,28 @@
+linux-firmware (20250901.git993ff19b-0ubuntu1.5) questing; urgency=medium
+
+  * Miscellaneous Ubuntu changes
+    - [Workflow] Update the gitea workflow
+    - [Workflow] Move checkout to top of workflow
+  * [SRU] Upgrade Intel xe GUC to v70.49.4 for Intel Panther Lake (LP: #2127969)
+    - xe: Update GUC to v70.49.4 for BMG, LNL, PTL
+  * [SRU][R/Q/N] mt7925: Support 802.11d and CQM events for roaming (LP: #2130381)
+    - linux-firmware: update firmware for MT7925 WiFi device
+  * RTL8922A BT USB: Bluetooth: hci0: RTL: download fw command failed (-13) (LP: #2131732)
+    - rtl_bt: Update RTL8922A BT USB firmware to 0x41C0_C905
+  * Support for Cirrus Logic audio solution CS42L43 with amplifiers  on new Dell PTL platform (LP: #2131725)
+    - cirrus: cs42l45: Add firmware for Cirrus Logic CS42L45 SDCA codec
+    - cirrus: cs35l57: Add firmware for a few Dell products
+  * Add TI tas2781 support for HP platforms (LP: #2133664)
+    - linux-firmware: Create audio folder in ti folder, and move all the audio firmwares into it
+    - ASoC: tas2781: Update dsp firmware for HP and ASUS projects
+  * Update aic100 fw for power issues (LP: #2131936)
+    - qcom: Update aic100 firmware files
+    - qcom: Update aic100 firmware files
+  * Support Qualcomm RB4 graphics firmware (LP: #2133787)
+    - qcom: Update A623 GMU fw
+
+ -- Juerg Haefliger <juerg.haefliger@canonical.com>  Mon, 08 Dec 2025 13:47:50 +0100
+
 linux-firmware (20250901.git993ff19b-0ubuntu1.4) questing; urgency=medium
 
   * [SRU] eDP showing garbage on GPT1 platforms (LP: #2129011)
